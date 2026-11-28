@@ -101,3 +101,6 @@ d.conditional_formatting.add(f"J5:J{last}",FormulaRule(formula=['LEFT(J5,5)="CHE
 d.conditional_formatting.add(f"J5:J{last}",FormulaRule(formula=['LEFT(J5,6)="BREACH"'],fill=PatternFill("solid",bgColor="F8B4B4")))
 wb.move_sheet("Rules",offset=0)
 wb.save("Funded Account Drawdown Tracker.xlsx")
+# save formula results into the file (previews do not calculate); needs soffice
+import os, subprocess, sys
+subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../../tools","cache_values.py"),"Funded Account Drawdown Tracker.xlsx"],check=True)

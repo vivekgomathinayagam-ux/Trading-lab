@@ -189,4 +189,7 @@ for ref in ["B5:F5","B7:F7","B9:F9","B11:F11","B13:F13","B15:F15"]:
     k.conditional_formatting.add(ref,CellIsRule(operator="greaterThan",formula=["0"],fill=PatternFill("solid",bgColor="C6EFCE")))
     k.conditional_formatting.add(ref,CellIsRule(operator="lessThan",formula=["0"],fill=PatternFill("solid",bgColor="FFC7CE")))
 wb.save("../Options Day Trader Journal.xlsx")
+# save formula results into the file (previews do not calculate); needs soffice
+import os, subprocess, sys
+subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../../tools","cache_values.py"),"../Options Day Trader Journal.xlsx"],check=True)
 print("saved")

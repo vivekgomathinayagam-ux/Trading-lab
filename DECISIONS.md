@@ -449,3 +449,10 @@ Newest at the bottom. Changes to risk caps / risk engine / anything touching liv
 
 ## 2026-11-27 Accountant
 - Day 24 close (half day): 1 paper trade (Volume spike QQQ +$0.70, eod 12:56 ET); no retire triggers (no desk at 30 trades). Early-close handling worked on its first live half day. Small leftover gap, no code or desk change: `engine/clock.py` still closes at 16:00 (stale-quote warnings and empty `marks` after 13:00). In STATE.md Known gaps.
+
+## 2026-11-28 Hustle Department
+- Corrected a wrong promotion record: the Toolkit is not on Gumroad Discover. Gumroad requires payout settings, a $100 balance from genuine sales, a risk review (about 3 weeks), and per product a successful sale, a category and ratings (gumroad.com/help/article/79-gumroad-discover). Discover is no longer counted as a channel.
+- Ruled out TradingView, Elite Trader, NexusFi, Stocktwits and Product Hunt for promotion from their own rules pages (`hustles/templates/promo/COMMUNITY_RULES.md`). Reddit, X and Discord stay unchecked until a Chrome session. Drafts rewritten: no repo link, because the public repo exposes the paid files.
+- Product change: all four .xlsx files now carry saved formula results (`hustles/tools/cache_values.py`, run by the build scripts), so a viewer that does not calculate shows numbers. LibreOffice checks pass; Excel untested. Upload stays queued.
+- No third experiment: every sales channel found needs an account step or a browser publish, and a new Gumroad product would get no Discover traffic before its first sales. No price, title or cover change. No kill today; the Dec 11 rules stand.
+- Cadence unchanged (daily 8:43 PT): the Drawdown Tracker is not live, so the Tue/Fri condition is not met. No sale, so no message to Vivek about it.

@@ -84,3 +84,6 @@ put(v,19,"Fits your risk limit?",'=IF(Account!B14<>"OK","Check inputs: Account t
 put(v,20,"Most contracts that fit",ok("$B$21",'IF(Account!$B$14<>"OK","",ROUNDDOWN(ROUND(Account!B5/B18,9),0))'),"0")
 put(v,21,"Check on inputs",'=IF(AND(B3<>"Bull call (debit)",B3<>"Bear put (debit)",B3<>"Bull put (credit)",B3<>"Bear call (credit)"),"Pick the spread type from the list",IF(OR(N(B4)<=0,N(B5)<=0),"Enter both strikes",IF(N(B5)<=N(B4),"Higher strike must be above lower strike",IF(N(B6)<=0,"Enter the net price (above 0)",IF(N(B7)<1,"Enter the number of contracts (1 or more)",IF(N(B7)<>INT(N(B7)),"Contracts must be a whole number",IF(N(B8)<=0,"Enter the multiplier (100 for US options)",IF(N(B9)<0,"Fees cannot be negative",IF(AND(B13="Debit",N(B6)>=B5-B4),"Debit is at or above the width: check the price",IF(AND(B13="Credit",N(B6)>=B5-B4),"Credit is at or above the width: check the price","OK"))))))))))')
 wb.save("../Options Risk and Position Size Calculator.xlsx"); print("ok")
+# save formula results into the file (previews do not calculate); needs soffice
+import os, subprocess, sys
+subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../../tools","cache_values.py"),"../Options Risk and Position Size Calculator.xlsx"],check=True)

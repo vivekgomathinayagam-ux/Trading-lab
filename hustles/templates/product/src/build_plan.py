@@ -84,3 +84,6 @@ w["A15"]="The one change I will make next week:"; w["A15"].font=Font(bold=True);
 w["A17"]="Sample rows above are made up. Overwrite them (room for six days; type 0 in rule breaks on a clean day). The rule-following rate measures whether you followed your plan, not whether trades made money."
 w["A17"].font=Font(italic=True,color="667085")
 wb.save("Options Trading Plan and Checklist Pack.xlsx")
+# save formula results into the file (previews do not calculate); needs soffice
+import os, subprocess, sys
+subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),"../../../tools","cache_values.py"),"Options Trading Plan and Checklist Pack.xlsx"],check=True)

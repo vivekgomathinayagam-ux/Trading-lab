@@ -1,11 +1,28 @@
 # Community post drafts (QUEUED for an interactive session in Vivek's Chrome)
-Do not add personal stories or say the files are in personal use unless Vivek says so himself (removed 2026-11-26: nothing in the records showed it). Upload the fixed files before posting any of this. Do not claim Excel or Google Sheets testing: only LibreOffice has been used.
-Rules: post only where the group's own rules allow self-promotion or a "show your project" thread; read the rules first; one post per community; say it is AI-assisted; no results claims; no reposting; no DMs. Skip a community if rules are unclear.
-Link for all: https://vivekgo8.gumroad.com/l/aobhdm . Free page to lead with: promo/pages/options-position-size-cheat-sheet.md
+Check COMMUNITY_RULES.md first. No site is confirmed open yet.
+Rules: post only where the group's own rules allow self-promotion or a "show your project" thread; one post per community; say it is AI-assisted; no results claims; no reposting; no DMs. Skip a community if rules are unclear. Do not hold a conversation as Vivek: the posts invite no replies.
+Do not add personal stories or say the files are in personal use unless Vivek says so himself (removed 2026-11-26: nothing in the records showed it). Upload the fixed files before posting any of this. Say only what was tested: LibreOffice and Google Sheets calculations; not Excel.
+Do not link to the GitHub repo: it is public and the paid files can be downloaded from it.
+Link: https://vivekgo8.gumroad.com/l/aobhdm
 
-## Draft A: "free tool" post (preferred, leads with the free cheat sheet)
-Title: Free cheat sheet: how many options contracts fit your risk rule (with worked examples)
-Body: Here is the position-size arithmetic written down in one place: dollar risk = account x risk %, contracts = dollar risk / max loss of one contract, with the max-loss formulas for long options and debit/credit verticals and three worked examples. It is plain arithmetic, not a signal or advice. [link to cheat sheet] If you would rather have it in a spreadsheet with a trade journal, there is also a paid one from me ($12, built with AI assistance). [Gumroad link]. Happy to answer questions about the formulas.
+## Draft A: self-contained free post (preferred)
+Title: How many options contracts fit your risk rule (formula + 3 worked examples)
+Body:
+Dollar risk per trade = account size x risk percent.
+Contracts = dollar risk / max loss of ONE contract, rounded down. If the answer is 0, the trade is too big for the rule.
+
+Max loss per contract (x100 multiplier), before fees:
+- Long call or put: premium x 100
+- Debit vertical: net debit x 100
+- Credit vertical: (width - credit) x 100
+
+Example, $2,000 account at 5% = $100 of risk (made-up prices):
+1. Long option at 0.45: $45 each, so 2 contracts ($90 at risk).
+2. Debit vertical, 0.50 debit: $50 each, so 2 contracts.
+3. $1-wide credit vertical, 0.30 credit: $70 each, so 1 contract.
+
+Add your fees to the max loss. This is arithmetic, not advice or a signal; options can lose money.
+Written with AI assistance. I also sell a $12 spreadsheet version with a trade journal: [link]
 
 ## Draft B: "show your project" thread
-A trade journal + options risk calculator as .xlsx files, built with AI assistance (Claude). It works out win rate, expectancy, profit factor, drawdown and, before the trade, max loss, breakeven and max contracts for a risk limit. It does not tell you what to trade. $12 one time. [link]. Feedback on the layout is welcome.
+A trade journal and options risk calculator as .xlsx files, built with AI assistance (Claude). It works out win rate, expectancy, profit factor and drawdown from the trades you type, and before a trade it shows max loss, breakeven and the most contracts that fit your risk limit. It does not tell you what to trade, and it makes nobody profitable. Calculations were checked in LibreOffice and Google Sheets, not in Excel. $12 one time: [link]
