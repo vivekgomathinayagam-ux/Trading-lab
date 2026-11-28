@@ -19,6 +19,7 @@ DESKS = ["orb_vol", "ema_vol", "volspike", "ema_vol_v2"]
 UNDER = {"SPY": ("spy", 1), "UPRO": ("spy", 1), "SPXU": ("spy", -1),
          "QQQ": ("qqq", 1), "TQQQ": ("qqq", 1), "SQQQ": ("qqq", -1)}
 TIME = re.compile(r"\b(\d{1,2}):(\d{2})\s*ET\b")
+NEGATED = re.compile(r'\s*"?\s*(no|none|nothing)\b', re.I)
 
 
 def event_times(day: str, items: list) -> list[datetime]:
@@ -26,6 +27,8 @@ def event_times(day: str, items: list) -> list[datetime]:
     for it in items or []:
         txt = it if isinstance(it, str) else json.dumps(it)
         if "already out" in txt or re.search(r"\bclose[ds]?\b", txt):
+            continue
+        if NEGATED.match(txt):       # "No scheduled 10:00 ET release found" is not an event (coach 11-27)
             continue
         for h, m in TIME.findall(txt):
             h, m = int(h), int(m)

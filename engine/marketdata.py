@@ -54,6 +54,10 @@ class YahooBars:
                 continue
             if None in (o, h, l, c) or min(o, h, l, c) <= 0:
                 continue
+            if int(t) % 60:
+                # Off-minute placeholder row (e.g. stamped 10:01:56, o=h=l=c, volume 0). Taking it
+                # made the runner skip the real 10:01:00 bar when it arrived later (LESSONS 60).
+                continue
             dt = datetime.fromtimestamp(t, timezone.utc)
             if dt + timedelta(seconds=60) > now - timedelta(seconds=2):   # minute not finished yet
                 continue

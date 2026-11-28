@@ -1,0 +1,355 @@
+{
+ "period": [
+  "2026-10-26",
+  "2026-11-27"
+ ],
+ "sessions": 24,
+ "spy": {
+  "ret_pct": -4.77,
+  "sharpe": -1.63
+ },
+ "desks": {
+  "orb_vol": {
+   "all": {
+    "n": 13,
+    "win": 23.1,
+    "exp": -0.535,
+    "ci": [
+     -1.071,
+     0.026
+    ],
+    "pf": 0.22,
+    "ret_pct": -6.79,
+    "max_dd": -6.84,
+    "usd": -67.91
+   },
+   "clean": {
+    "n": 9,
+    "win": 22.2,
+    "exp": -0.577,
+    "ci": [
+     -1.29,
+     0.218
+    ],
+    "pf": 0.27,
+    "ret_pct": -5.07,
+    "max_dd": -5.12,
+    "usd": -50.72
+   },
+   "sharpe": -5.85,
+   "days_traded": 13,
+   "exits": {
+    "eod": 12,
+    "stop": 1
+   }
+  },
+  "ema_vol": {
+   "all": {
+    "n": 14,
+    "win": 21.4,
+    "exp": -0.216,
+    "ci": [
+     -0.421,
+     0.034
+    ],
+    "pf": 0.32,
+    "ret_pct": -3.0,
+    "max_dd": -4.05,
+    "usd": -30.02
+   },
+   "clean": {
+    "n": 11,
+    "win": 18.2,
+    "exp": -0.199,
+    "ci": [
+     -0.448,
+     0.106
+    ],
+    "pf": 0.36,
+    "ret_pct": -2.18,
+    "max_dd": -3.23,
+    "usd": -21.79
+   },
+   "sharpe": -5.55,
+   "days_traded": 14,
+   "exits": {
+    "eod": 14
+   }
+  },
+  "volspike": {
+   "all": {
+    "n": 24,
+    "win": 45.8,
+    "exp": 0.355,
+    "ci": [
+     -0.282,
+     1.044
+    ],
+    "pf": 1.83,
+    "ret_pct": 8.53,
+    "max_dd": -4.24,
+    "usd": 85.34
+   },
+   "clean": {
+    "n": 19,
+    "win": 36.8,
+    "exp": 0.251,
+    "ci": [
+     -0.46,
+     1.03
+    ],
+    "pf": 1.55,
+    "ret_pct": 4.73,
+    "max_dd": -4.31,
+    "usd": 47.25
+   },
+   "sharpe": 3.23,
+   "days_traded": 24,
+   "exits": {
+    "eod": 19,
+    "stop": 3,
+    "eod_safety": 1,
+    "target": 1
+   }
+  },
+  "ema_vol_v2": {
+   "all": {
+    "n": 10,
+    "win": 30.0,
+    "exp": -0.166,
+    "ci": [
+     -0.453,
+     0.187
+    ],
+    "pf": 0.45,
+    "ret_pct": -1.66,
+    "max_dd": -2.71,
+    "usd": -16.62
+   },
+   "clean": {
+    "n": 7,
+    "win": 28.6,
+    "exp": -0.12,
+    "ci": [
+     -0.509,
+     0.328
+    ],
+    "pf": 0.59,
+    "ret_pct": -0.84,
+    "max_dd": -1.89,
+    "usd": -8.39
+   },
+   "sharpe": -3.19,
+   "days_traded": 10,
+   "exits": {
+    "eod": 10
+   }
+  },
+  "cvd_spy": {
+   "all": {
+    "n": 14,
+    "win": 42.9,
+    "exp": -0.137,
+    "ci": [
+     -0.36,
+     0.043
+    ],
+    "pf": 0.3,
+    "ret_pct": -1.91,
+    "max_dd": -2.07,
+    "usd": -19.14
+   },
+   "clean": {
+    "n": 14,
+    "win": 42.9,
+    "exp": -0.137,
+    "ci": [
+     -0.36,
+     0.043
+    ],
+    "pf": 0.3,
+    "ret_pct": -1.91,
+    "max_dd": -2.07,
+    "usd": -19.14
+   },
+   "sharpe": -4.1,
+   "days_traded": 14,
+   "exits": {
+    "cvd_sell": 14
+   }
+  },
+  "cvd_tqqq": {
+   "all": {
+    "n": 14,
+    "win": 42.9,
+    "exp": -0.606,
+    "ci": [
+     -1.324,
+     0.05
+    ],
+    "pf": 0.28,
+    "ret_pct": -8.27,
+    "max_dd": -9.79,
+    "usd": -82.7
+   },
+   "clean": {
+    "n": 14,
+    "win": 42.9,
+    "exp": -0.606,
+    "ci": [
+     -1.324,
+     0.05
+    ],
+    "pf": 0.28,
+    "ret_pct": -8.27,
+    "max_dd": -9.79,
+    "usd": -82.7
+   },
+   "sharpe": -5.22,
+   "days_traded": 14,
+   "exits": {
+    "cvd_sell": 11,
+    "stop": 3
+   }
+  }
+ },
+ "week": {
+  "orb_vol": {
+   "n": 1,
+   "usd": -22.67,
+   "wins": 0
+  },
+  "ema_vol": {
+   "n": 3,
+   "usd": 5.47,
+   "wins": 1
+  },
+  "volspike": {
+   "n": 4,
+   "usd": -25.23,
+   "wins": 2
+  },
+  "ema_vol_v2": {
+   "n": 3,
+   "usd": 4.37,
+   "wins": 1
+  },
+  "cvd_spy": {
+   "n": 0,
+   "usd": 0.0,
+   "wins": 0
+  },
+  "cvd_tqqq": {
+   "n": 0,
+   "usd": 0.0,
+   "wins": 0
+  },
+  "SPY_pct": 5.07
+ },
+ "flag_rows": 15,
+ "newsie_bias": [
+  {
+   "day": "2026-11-18",
+   "sym": "SPY",
+   "bias": "up",
+   "oc_pct": -0.41,
+   "result": "wrong"
+  },
+  {
+   "day": "2026-11-18",
+   "sym": "QQQ",
+   "bias": "up",
+   "oc_pct": -0.24,
+   "result": "wrong"
+  },
+  {
+   "day": "2026-11-19",
+   "sym": "SPY",
+   "bias": "neutral",
+   "oc_pct": -2.94,
+   "result": "none"
+  },
+  {
+   "day": "2026-11-19",
+   "sym": "QQQ",
+   "bias": "neutral",
+   "oc_pct": -3.87,
+   "result": "none"
+  },
+  {
+   "day": "2026-11-20",
+   "sym": "SPY",
+   "bias": "down",
+   "oc_pct": -3.17,
+   "result": "right"
+  },
+  {
+   "day": "2026-11-20",
+   "sym": "QQQ",
+   "bias": "down",
+   "oc_pct": -4.5,
+   "result": "right"
+  },
+  {
+   "day": "2026-11-23",
+   "sym": "SPY",
+   "bias": "down",
+   "oc_pct": -0.27,
+   "result": "right"
+  },
+  {
+   "day": "2026-11-23",
+   "sym": "QQQ",
+   "bias": "down",
+   "oc_pct": -0.78,
+   "result": "right"
+  },
+  {
+   "day": "2026-11-24",
+   "sym": "SPY",
+   "bias": "down",
+   "oc_pct": 0.51,
+   "result": "wrong"
+  },
+  {
+   "day": "2026-11-24",
+   "sym": "QQQ",
+   "bias": "down",
+   "oc_pct": -0.3,
+   "result": "right"
+  },
+  {
+   "day": "2026-11-25",
+   "sym": "SPY",
+   "bias": "up",
+   "oc_pct": 1.93,
+   "result": "right"
+  },
+  {
+   "day": "2026-11-25",
+   "sym": "QQQ",
+   "bias": "down",
+   "oc_pct": 2.71,
+   "result": "wrong"
+  },
+  {
+   "day": "2026-11-27",
+   "sym": "SPY",
+   "bias": "down",
+   "oc_pct": 0.01,
+   "result": "wrong"
+  },
+  {
+   "day": "2026-11-27",
+   "sym": "QQQ",
+   "bias": "down",
+   "oc_pct": 0.82,
+   "result": "wrong"
+  }
+ ],
+ "newsie_bias_tally": {
+  "wrong": 6,
+  "right": 6,
+  "none": 2
+ }
+}
