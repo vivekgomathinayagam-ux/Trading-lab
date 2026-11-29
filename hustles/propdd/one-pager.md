@@ -1,5 +1,5 @@
 # Hustle: Funded-Account Drawdown Tracker (experiment 2)
-**Stage:** building (file built and recalculated 2026-10-29; listing is browser-only work, queued) · **Price:** $9 · **Start cost:** $0
+**Stage:** dropped 2026-11-29, never published (Gumroad's terms restrict automated access, so publishing needs Vivek by hand; see `hustles/PLATFORM_TERMS.md`) · **Price:** $9 · **Start cost:** $0
 
 ## What it is
 An Excel/Google Sheets workbook for traders in funded-account challenges. Type the firm's rules once (start balance, target, daily loss, max drawdown, trailing or static, floor locks at start or not), log each day's P&L, and it shows balance, highest end balance, drawdown floor, dollars of cushion, daily-loss used and a status line.

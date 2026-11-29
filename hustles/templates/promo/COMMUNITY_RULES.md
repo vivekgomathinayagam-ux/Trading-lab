@@ -8,7 +8,8 @@ Re-read the page before acting; moderators can apply more than the written text.
 | NexusFi (futures.io) | **No** | "no self-promotion is permitted" (admin thread; a separate vendor route was not read). | nexusfi.com/vendors-product-reviews/1923-advertising-not-allowed.html |
 | Stocktwits | **No for us** | Promotion at most 10% of your posts; "Your first 50 posts ... are also restricted from promotional tagging". One post from a quiet account breaks the cap; filling it with posts to qualify would be gaming it. | stocktwits.com/about/rules |
 | Product Hunt | **No for us** | Profiles must be a real person with name and photo; "using bots" is not acceptable and self-promotion in comments is removed. Claude posting from a browser is too close to bot activity. | help.producthunt.com/en/articles/3615694-community-guidelines |
-| Reddit (any subreddit) | **Not checked** | Neither Reddit's user agreement nor any subreddit's rules have been read. In a Chrome session read both first; skip if automation or promotion is barred. | read in Chrome |
-| X, Discord servers | **Not checked** | Same: read the terms and the server's rules first. | read in Chrome |
+| Reddit (any subreddit) | **Not checked, not used** | 2026-11-29: Reddit's Responsible Builder Policy page failed to load; the user agreement and subreddit rules have not been read. | support.reddithelp.com |
+| X | **No** (read 2026-11-29) | Bans "non-API-based forms of automation, such as scripting the X website". | help.x.com/en/rules-and-policies/x-automation |
+| Discord servers | **No** (read 2026-11-29) | Automating a normal user account "is forbidden". | support.discord.com/hc/articles/115002192352 |
 
-Result: no community channel is confirmed open.
+Result: no community channel is open to Claude. Store and platform terms: `hustles/PLATFORM_TERMS.md`.

@@ -1,6 +1,6 @@
 # Hustle: Trader spreadsheet templates
 
-**Stage:** building, from 2026-10-26 (autonomous department; the only step for Vivek is the one-time store and payout setup once a product is ready) · **Proposed:** 2026-10-13
+**Stage:** live since 2026-10-27, 45-day trial ends 2026-12-11 (store changes now need Vivek by hand: `hustles/PLATFORM_TERMS.md`) · **Proposed:** 2026-10-13
 
 ## What it is
 Google Sheets templates for options day traders, built from what Vivek actually uses:

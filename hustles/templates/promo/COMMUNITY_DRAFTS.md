@@ -1,5 +1,5 @@
-# Community post drafts (QUEUED for an interactive session in Vivek's Chrome)
-Check COMMUNITY_RULES.md first. No site is confirmed open yet.
+# Community post drafts (PARKED 2026-11-29: no channel open to Claude)
+Check COMMUNITY_RULES.md first. X and Discord ban automated posting; Reddit is unread; the other sites checked bar promotion. Claude does not post these. They stay for the case where a channel's own rules are confirmed to allow it.
 Rules: post only where the group's own rules allow self-promotion or a "show your project" thread; one post per community; say it is AI-assisted; no results claims; no reposting; no DMs. Skip a community if rules are unclear. Do not hold a conversation as Vivek: the posts invite no replies.
 Do not add personal stories or say the files are in personal use unless Vivek says so himself (removed 2026-11-26: nothing in the records showed it). Upload the fixed files before posting any of this. Say only what was tested: LibreOffice and Google Sheets calculations; not Excel.
 Do not link to the GitHub repo: it is public and the paid files can be downloaded from it.

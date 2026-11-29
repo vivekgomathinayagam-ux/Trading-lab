@@ -1,4 +1,5 @@
 # Trader Toolkit: promotion plan (Vivek's standing order, 2026-10-27)
+**2026-11-29: no channel below is currently open to Claude.** Gumroad's terms restrict automated access, so store changes (title, price, cover tests included) and analytics reads stop (`../../PLATFORM_TERMS.md`, `../../BY_HAND.md`). X and Discord ban automated posting.
 Goal: sales, as fast as honest channels allow. Store: https://vivekgo8.gumroad.com/l/aobhdm ($12).
 
 ## Live now (done in the store, $0)
@@ -9,7 +10,7 @@ Goal: sales, as fast as honest channels allow. Store: https://vivekgo8.gumroad.c
 1. Gumroad Discover: closed until the thresholds above are met, so it brings no first sale. Do not count it as a channel.
 2. Own pages Claude can publish without Vivek: a free "position size cheat sheet" page + sample (repo/Pages or artifact) that links to the product. Search-friendly text for: "options position size calculator", "options trading journal spreadsheet", "max loss vertical spread calculator". No profit claims.
 3. Gumroad affiliates: allowed to open the product to affiliates later; only after the first sale (costs a commission, never up-front money).
-4. Community posts (check COMMUNITY_RULES.md first; five sites are already ruled out): ONLY in Vivek's interactive Chrome session, ONLY where the group's rules allow self-promotion, one honest post per community, saying it was built with AI and what it is. Each post is read against the group's rules first. No reposting, no sock accounts, no DMs.
+4. Community posts (check COMMUNITY_RULES.md first; X, Discord and five other sites are ruled out, Reddit unread): ONLY where automated posting is permitted, from Vivek's interactive Chrome session, ONLY where the group's rules allow self-promotion, one honest post per community, saying it was built with AI and what it is. Each post is read against the group's rules first. No reposting, no sock accounts, no DMs.
 
 ## Public hosting for the free pages (checked 2026-11-25)
 GitHub's docs say Pages is not allowed as hosting to run an online business or any site "primarily directed at either facilitating commercial transactions" (docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). A free reference site with one product link is not named either way. If it is switched on in a Chrome session, keep every page useful without the purchase and keep the product link as a footnote. A publishing source has to be chosen in repo settings, so a cloud run does not try it. Do not publish from the repo root: it would serve the paid files (they are already downloadable from the public repo, found 2026-11-26).
@@ -21,4 +22,4 @@ The free pages are readable only because the repo is public, and the same repo e
 Fake reviews or testimonials, fake accounts, buying/faking sales, spam or mass DMs, claiming the sheet makes money, pretending Vivek is someone else, posting where rules ban it.
 
 ## Measure
-Gumroad Analytics (views, conversion) -> hustles/LEDGER.csv rows only from real Gumroad sales. Change cover, title or price one at a time and log each change in worklog.md.
+Sales reach the ledger only from a real record: Vivek's report from Gumroad Analytics or a sale email a connector can read. Claude does not read Gumroad pages. Any listing change is made by hand, one at a time, and logged in worklog.md.

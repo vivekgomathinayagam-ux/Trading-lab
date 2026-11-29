@@ -182,3 +182,12 @@
 - Promotion: read the posting rules of TradingView, Elite Trader, NexusFi, Stocktwits and Product Hunt; none is usable (promo/COMMUNITY_RULES.md). Reddit, X and Discord not read. Rewrote the two drafts: Draft A now carries the formula in the post, no repo link (the repo exposes the paid files), no invitation to chat. Cheat sheet no longer implies Excel was tested.
 - One change type to the live product (saved results); price, title, cover untouched. No new free page.
 - QUEUED for Chrome, in order: (1) upload the current three files, FAQ answers and Stats screenshot (product/listing/v1.2-fixes.md), (2) read Gumroad analytics, (3) make the repo private, or ask Vivek to (free-page links will break), (4) publish the Drawdown Tracker, (5) read Reddit's terms and a subreddit's rules before any post.
+
+## 2026-11-29 (cloud run)
+- Measure: no new City Hall answers for hustles; Gmail disconnected; Drive search for "gumroad" empty; no Gumroad connector in the registry search; web search surfaced neither the product nor the free pages; one try at the public product page returned nothing (fetch permission not answered, not retried). Ledger unchanged, nothing estimated. Day 34 of 45.
+- Platform terms (hustles/PLATFORM_TERMS.md): Gumroad's terms restrict automated software on its pages, with an exception only for search engines; listing edits by agent are not named either way. Treated as not permitted: no more Gumroad reads or edits by Claude. X and Discord ban automated posting. Reddit's policy page did not load. The Chrome queue is replaced by hustles/BY_HAND.md.
+- Disclosure: the Oct 27-28 browser sessions published and edited the listing and read stats, and earlier cloud runs opened the product page, before these terms were read.
+- Build: new check hustles/tools/qa_ooxml.py (Excel file structure against the ISO 29500 schemas plus Excel's cell and formula rules): 4 files, 0 problems; 7 of 7 planted faults caught. Product files unchanged. Excel itself still untested.
+- No price, title or cover change; no new free page (no channel would show it to anyone).
+- Third experiment: not started. Every channel found needs an account step, posting that terms bar, or Gumroad publishing by hand.
+- Cadence: the switch to Tue/Fri was refused (a scheduled run cannot change scheduled tasks without approval); stays daily.
