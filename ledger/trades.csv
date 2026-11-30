@@ -179,3 +179,5 @@ ts,event,mode,strategy,symbol,side,qty,price,source,order_id,max_loss,cost,note
 2026-11-27T17:56:18+00:00,exit,paper,volspike,QQQ,sell,1,647.6105,yahoo_rt+slip,,,,eod; pnl $+0.70; sandbox ok 42145828
 2026-11-30T16:19:39+00:00,entry,paper,orb_vol,TQQQ,buy,18,50.6603,yahoo_rt+slip,,22.8,911.89,sandbox ok 42186292
 2026-11-30T17:14:38+00:00,entry,paper,volspike,SPY,buy,1,733.3466,yahoo_rt+slip,,18.33,733.35,sandbox ok 42190203
+2026-11-30T20:25:38+00:00,entry,paper,ema_vol,SPY,buy,1,733.9968,yahoo_rt+slip,,18.35,734.0,sandbox ok 42206501
+2026-11-30T20:25:42+00:00,entry,paper,ema_vol_v2,SPY,buy,1,733.9968,yahoo_rt+slip,,18.35,734.0,sandbox ok 42206504
