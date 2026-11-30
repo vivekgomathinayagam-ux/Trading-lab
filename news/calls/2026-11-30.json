@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-30",
+  "written_at_pt": "05:55",
+  "author": "Newsie (scheduled pre-market run, file 8)",
+  "notes": "Scores still 2 of 12 (17%, all in 50-65), below the ~50% no-skill baseline, so confidence stays near 50. Researcher asked me to keep issuing calls on normal days; today is a normal-sized gap (SPY ~+0.4%, QQQ ~+0.7%), so one single-stock call. Friday Nov 27 (our bars): SPY 725.86 open, low 719.62, close 728.68; QQQ 645.72 / 636.72 / 650.99; my fade lean was wrong (flush to 10:05, then trend up into 13:00). Setup today: Forbes 05:22 ET: NDX futures +0.84%, S&P +0.45%, Dow +0.2%; PiQ 05:01 ET: NDX +0.71%, S&P +0.37%. Unusual Whales 07:45 ET (page time; read before 06:00 PT, so likely mislabelled or ET/PT mix-up, treat with care): SPY 731.34 (+0.4%), QQQ 655.59 (+0.7%). Drivers: AI/chip rebound continues after the best week in a while (NDX still ~-6% in November, ~14% below its Oct 6 high); last trading day of November (month-end flows). NVDA ~-1% premarket ($149) after +20% last week: closed-door House meeting Tue Dec 1, public Senate Banking hearing Thu Dec 3, developer conference in Washington starts today. Money markets fully price a 25 bp HIKE at the Dec 9 FOMC; payrolls Fri Dec 4 (consensus ~+90k). Dollar near a 20-month high. Single names seen, not called: MU +4.1% (no specific catalyst, sympathy), SNDK +6.1%, AMD +2.1%, ORCL +1.4%, TSLA +1.6% / SpaceX -1% on a WSJ report of a near all-stock merger (big, two-sided, no call), LIND +24% (cash deal at $41, arb, no move left), Anthropic +2.9%. No Skylit credits used. I could not confirm today's data calendar from a primary source; Chicago PMI normally prints 09:45 ET on the last business day of the month.",
+  "calls": [
+    {
+      "ticker": "MCHP",
+      "direction": "up",
+      "move_pct": 0.6,
+      "window_et": "10:00-11:30",
+      "confidence": 52,
+      "catalyst": "Sunday announcement: Microchip will separate its Data Center Solutions unit into a standalone business and raised its fiscal Q3 revenue forecast. Premarket +2.4%.",
+      "macro_link": "Chip rebound tape (MU, AMD, AVGO up premarket); SMH tailwind if the AI bid holds.",
+      "chart_note": "Already +4.7% on Friday before the news, so the gap stacks on a run; window starts at 10:00 so the opening range has formed. Not checked against our bars (MCHP not in the bot's log).",
+      "volume_note": "Fresh corporate news on a Monday should bring heavy relative volume; not measured.",
+      "flow_note": "Not checked (no Skylit credits used).",
+      "sources": [
+        "https://unusualwhales.com/news/premarket-brief-stocks-futures-ai-shares-steady-2026-11-30",
+        "https://piqmarkets.com/story/us-index-futures-rise-as-ai-linked-shares-steady-before-payrolls"
+      ]
+    }
+  ],
+  "market_read": {
+    "tone": "Mild risk-on gap up (SPY ~+0.4%, QQQ ~+0.7%) on month-end: AI/chip rebound extends, NVDA slightly red ahead of its Washington testimony, a Fed hike fully priced for Dec 9.",
+    "day_type": "chop with an upward drift (small gap, month-end flows, payrolls and FOMC still ahead); a trend day either way is less likely",
+    "spy_bias": {"direction": "up", "confidence": 53},
+    "qqq_bias": {"direction": "up", "confidence": 52},
+    "comment": "Bias is open-to-close from the gap open. Expected opens: SPY about 730-732, QQQ about 654-656 (Friday closes 728.68 / 650.99 in our bars; Friday highs 729.15 / 651.34, so both open just above them). Same direction on both, per the coach (SPY and QQQ split on only 1 of the last 10 sessions); QQQ a touch lower because NVDA is red and QQQ's gap is bigger. Lean up because Friday trended up from 10:05 into the close, the gap is small (gap-ups that faded on Nov 12, 17, 18 and 27 early were larger or stacked), and month-end rebalancing after an equity-down November leans buy. Against: a fully priced hike, a strong dollar and NVDA testimony headlines. Live tripwire (09:30-11:30): the first 5-min close below the 09:30-10:00 low drops both up leans to neutral; a 5-min close above the 09:30-10:00 high confirms them. If the open is a gap of 1%+ instead, ignore the bias: the first 15-30 min can swing 1-2% either way."
+  },
+  "event_risk": [
+    "09:45 ET Chicago PMI (November): usual slot for the last business day of the month, not confirmed from a calendar source",
+    "10:30 ET Dallas Fed manufacturing survey: usual slot, not confirmed",
+    "Unscheduled: NVDA developer conference headlines (Washington) and testimony previews; TSLA/SpaceX merger reports"
+  ],
+  "early_close_note": "Full session today, close 16:00 ET.",
+  "desk_flags": [
+    {"desk": "orb_vol", "flag": "normal", "reason": "Small gap and no major data; the possible 09:45 Chicago PMI lands at the end of the 09:30-09:45 range, a minor print. No change."},
+    {"desk": "ema_vol", "flag": "normal", "reason": "Normal day, up lean agrees with long entries. No change."},
+    {"desk": "volspike", "flag": "normal", "reason": "No reason to skip; long-only entries with a slight up lean. Note: off-minute row fix is live today, so volume reads should be cleaner."},
+    {"desk": "ema_vol_v2", "flag": "normal", "reason": "Same as ema_vol."}
+  ],
+  "sources": [
+    "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/",
+    "https://piqmarkets.com/story/us-index-futures-rise-as-ai-linked-shares-steady-before-payrolls",
+    "https://unusualwhales.com/news/premarket-brief-stocks-futures-ai-shares-steady-2026-11-30"
+  ]
+}
