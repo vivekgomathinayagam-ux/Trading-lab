@@ -1,82 +1,39 @@
 {
-  "as_of": "2026-11-30T20:46:38+00:00",
+  "as_of": "2026-11-30T20:59:38+00:00",
   "mode": "paper",
-  "equity": 1184.09,
-  "settled_cash": -1928.05,
+  "equity": 1188.34,
+  "settled_cash": 1188.34,
   "peak_equity": 1196.09,
   "start_of_day_equity": 1170.46,
-  "drawdown": 0.01,
+  "drawdown": 0.0065,
   "kill_switch_on": false,
   "paper_equity_start": 1000.0,
-  "positions": [
-    {
-      "cost_basis": 2197.79,
-      "date_acquired": "2026-11-30T17:14:38.963Z",
-      "id": 2791678,
-      "quantity": 3.0,
-      "symbol": "SPY"
-    },
-    {
-      "cost_basis": 900.72,
-      "date_acquired": "2026-11-30T16:19:39.016Z",
-      "id": 2791246,
-      "quantity": 18.0,
-      "symbol": "TQQQ"
-    }
-  ],
+  "positions": [],
   "strategies": [],
   "daytrade_desks": [
     {
       "desk": "orb_vol",
       "label": "ORB + volume",
-      "cash": 20.19,
-      "position": {
-        "sym": "TQQQ",
-        "qty": 18,
-        "entry_px": 50.6603175,
-        "stop": 49.393809562499996,
-        "target": 53.193333375,
-        "entry_t": "2026-11-30T11:19:38.288004-05:00"
-      }
+      "cash": 934.56,
+      "position": null
     },
     {
       "desk": "ema_vol",
       "label": "EMA 9/21 + volume",
-      "cash": 235.99,
-      "position": {
-        "sym": "SPY",
-        "qty": 1,
-        "entry_px": 733.99677,
-        "stop": 715.64685075,
-        "target": 770.6966085,
-        "entry_t": "2026-11-30T15:25:38.318920-05:00"
-      }
+      "cash": 970.33,
+      "position": null
     },
     {
       "desk": "volspike",
       "label": "Volume spike",
-      "cash": 351.99,
-      "position": {
-        "sym": "SPY",
-        "qty": 1,
-        "entry_px": 733.34664,
-        "stop": 715.012974,
-        "target": 770.013972,
-        "entry_t": "2026-11-30T12:14:38.295243-05:00"
-      }
+      "cash": 1086.34,
+      "position": null
     },
     {
       "desk": "ema_vol_v2",
       "label": "EMA 9/21 + volume v2",
-      "cash": 249.38,
-      "position": {
-        "sym": "SPY",
-        "qty": 1,
-        "entry_px": 733.99677,
-        "stop": 715.64685075,
-        "target": 770.6966085,
-        "entry_t": "2026-11-30T15:25:38.318920-05:00"
-      }
+      "cash": 983.72,
+      "position": null
     }
   ]
 }
