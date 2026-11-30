@@ -1,14 +1,21 @@
 {
-  "as_of": "2026-11-30T17:00:39+00:00",
+  "as_of": "2026-11-30T17:15:38+00:00",
   "mode": "paper",
-  "equity": 1168.3,
-  "settled_cash": 269.74,
+  "equity": 1176.12,
+  "settled_cash": -462.18,
   "peak_equity": 1181.9,
   "start_of_day_equity": 1170.46,
-  "drawdown": 0.0115,
+  "drawdown": 0.0049,
   "kill_switch_on": false,
   "paper_equity_start": 1000.0,
   "positions": [
+    {
+      "cost_basis": 731.92,
+      "date_acquired": "2026-11-30T17:14:38.963Z",
+      "id": 2791678,
+      "quantity": 1.0,
+      "symbol": "SPY"
+    },
     {
       "cost_basis": 900.72,
       "date_acquired": "2026-11-30T16:19:39.016Z",
@@ -41,8 +48,15 @@
     {
       "desk": "volspike",
       "label": "Volume spike",
-      "cash": 1085.34,
-      "position": null
+      "cash": 351.99,
+      "position": {
+        "sym": "SPY",
+        "qty": 1,
+        "entry_px": 733.34664,
+        "stop": 715.012974,
+        "target": 770.013972,
+        "entry_t": "2026-11-30T12:14:38.295243-05:00"
+      }
     },
     {
       "desk": "ema_vol_v2",
