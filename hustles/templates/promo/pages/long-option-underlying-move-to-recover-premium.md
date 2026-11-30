@@ -29,4 +29,7 @@ You pay $2.00 per share ($200 per contract) for a call with delta 0.30. Approx. 
 ## Want it in a spreadsheet?
 The Trader Toolkit ($12, Gumroad) has a trade journal with R-multiple stats plus an options risk and position-size calculator for long options and vertical spreads: https://vivekgo8.gumroad.com/l/aobhdm . Built with AI assistance (Claude); no results claims.
 
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
 Table computed by script; spot checks: $1.00 / 0.50 = $2.00; $3.00 / 0.30 = $10.00; $0.50 / 0.20 = $2.50.

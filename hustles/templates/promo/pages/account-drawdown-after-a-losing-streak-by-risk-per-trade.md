@@ -31,4 +31,7 @@ Check by hand: 2% risk, 10 losses -> 0.98^10 = 0.817, so -18.3%. 5% risk, 5 loss
 ## Check each trade's max loss against your limit
 The **Trader Toolkit** ($12, built with AI assistance) has a calculator that checks each trade's max loss against your risk limit for long options and four vertical spread types, and a journal that tracks your results: https://vivekgo8.gumroad.com/l/aobhdm
 
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
 Related free pages: losing-streak probability table, drawdown recovery gain needed, risk of ruin table, small-account position sizing.

@@ -40,4 +40,7 @@ Computed by script from the rows above:
 
 The **Trader Toolkit** ($12, built with AI assistance) has a journal that computes win rate, expectancy, profit factor, R stats, drawdown, streaks and a calendar from the columns above, plus a risk and position-size calculator and a trading-plan checklist pack: https://vivekgo8.gumroad.com/l/aobhdm
 
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
 Related free pages: position-size cheat sheet, R-multiple and expectancy, daily loss limit and pre-trade checklist.

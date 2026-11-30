@@ -11,6 +11,13 @@ Read 2026-11-29 from each platform's own pages unless noted. Rule: skip any plat
 
 Forum and community rules: `templates/promo/COMMUNITY_RULES.md`.
 
+## Gumroad's official API and command-line tool (found 2026-11-30; not cleared, not used)
+A different route from the website, so it may answer the question above. Nothing here has been checked against Gumroad's own pages.
+- Two third-party blogs say Antiwork (the company behind Gumroad) publishes a command-line tool that covers products, files, publishing and sales, and quote its tagline "Designed for humans and AI agents alike" (first release April 20, per [Letters by Burk, 2026-07-17](https://letters.byburk.net/p/gumroad-cli-and-agent); examples of product create, update, publish and file upload in [a DEV post](https://dev.to/rentierdigital/gumroad-just-became-scriptable-heres-the-12-agent-stack-that-runs-my-store-336i)). Neither mentions reading views, and neither says anything about the terms.
+- Search results show Gumroad pages at gumroad.com/api and gumroad.com/help/article/280-create-application-api. Not opened.
+- Sign-in is a browser approval by the account owner, or an access token. Claude never accepts or stores a token, so a cloud run cannot use this route.
+- To clear it: (1) the API terms or a written answer from Gumroad allow an AI assistant to use it; (2) Vivek signs the tool in himself on his own computer; (3) an interactive session there runs only product, file and sales-reading commands, never payout or refund ones.
+
 ## What follows for Gumroad
 - Claude stops fetching Gumroad pages (store, product, dashboard, analytics) and does not upload, edit or publish there, in cloud runs or in browser sessions.
 - It already did both before these terms were read: the 2026-10-27/28 browser sessions published and edited the listing and read its stats, and several cloud runs opened or tried to open the public product page (last attempt 2026-11-29, which returned nothing).

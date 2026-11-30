@@ -39,4 +39,7 @@ A $500 stock with 20% IV and 7 days to expiry: 500 x 0.20 x 0.1385 = **$13.85**,
 ## Check max loss against your limit
 The **Trader Toolkit** ($12, built with AI assistance) has a calculator that checks each trade's max loss against your risk limit for long options and four vertical spread types, and a journal that tracks your results: https://vivekgo8.gumroad.com/l/aobhdm
 
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
 Related free pages: vertical spread max loss, credit spread break-even win rate, small-account position sizing, expected value per trade in R.

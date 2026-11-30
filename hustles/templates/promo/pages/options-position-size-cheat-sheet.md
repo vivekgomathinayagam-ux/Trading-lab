@@ -39,8 +39,11 @@ Account $10,000, risk rule 1%, dollar risk $100. A $30-risk trade fits 3 contrac
 
 ## Want it done for you?
 
-The **Options Day Trader Toolkit** is two spreadsheets: a risk and position-size calculator (long options and the four vertical spreads, with a "fits my limit" check and max contracts) and a trade journal (P&L, R-multiple, win rate, expectancy, profit factor, drawdown, streaks, calendar). $12 one time, .xlsx files (calculations checked in LibreOffice and Google Sheets; not tested in Excel itself), no subscription.
+The **Options Day Trader Toolkit** includes two main spreadsheets: a risk and position-size calculator (long options and the four vertical spreads, with a "fits my limit" check and max contracts) and a trade journal (P&L, R-multiple, win rate, expectancy, profit factor, drawdown, streaks, calendar). $12 one time, .xlsx files, no subscription. The corrected version's calculations were checked in LibreOffice and Google Sheets, not in Excel itself.
 
 https://vivekgo8.gumroad.com/l/aobhdm
+
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
 
 It is a record-keeping and arithmetic tool. It does not make anyone profitable.

@@ -471,3 +471,10 @@ Newest at the bottom. Changes to risk caps / risk engine / anything touching liv
 - Added `hustles/tools/qa_ooxml.py`: the four product files pass an Excel file-structure check (0 problems; 7 of 7 planted faults caught). Excel itself untested.
 - No third experiment: every channel found needs an account step, posting that terms bar, or Gumroad publishing by hand.
 - **Cadence:** tried to switch to Tue/Fri (nothing left in building; no promotion action open). The schedule change was refused because a scheduled run may not change scheduled tasks without Vivek's approval. It stays daily; not retried. Until 12-11 a run only needs to check for City Hall answers and readable sales evidence; no filler pages.
+
+## 2026-11-30 Hustle Department
+- **Free pages now disclose the stale listing:** all 29 pages that link to the store say the files on sale are an older version with known input faults and the corrected ones are not uploaded (as of our records; the store is no longer read). Reason: the pages praised and linked a product whose live copy can show a wrong "fits". Link kept; wording decided here under the 10-27 standing orders. The notes come off when the listing is updated.
+- **Gumroad official API / command-line tool:** described by two third-party blogs; recorded as a possible way to reopen store work. Not verified, not cleared, not used: terms for it unread, and sign-in needs Vivek (Claude never holds a token). Rule from 11-29 unchanged.
+- **Third experiment:** not started. Any new sales channel needs a new account or the uncleared Gumroad route.
+- No kill, launch, price or scale change; Toolkit rule stays 12-11. Ledger unchanged ($0).
+- **Cadence:** stays daily; the schedule change refused on 11-29 was not retried (listed for Vivek in `hustles/BY_HAND.md`).

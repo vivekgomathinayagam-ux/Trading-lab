@@ -32,4 +32,7 @@ If you want a gap of 3% past your stop to cost no more than 1% of the account ($
 ## Want it in a spreadsheet?
 The Trader Toolkit ($12, Gumroad) has a trade journal that records planned risk and result in R for every trade, plus an options risk and position-size calculator: https://vivekgo8.gumroad.com/l/aobhdm . Built with AI assistance (Claude); no results claims.
 
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
 Table computed by script; spot checks: 2% stop, 3% past = 2.50R; 0.5% stop, 1% past = 3.00R; $5,000 position loses $250.

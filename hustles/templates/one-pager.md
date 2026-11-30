@@ -34,6 +34,8 @@ Retail options traders who want structure but don't want to build spreadsheets. 
 3. Vivek approves the listing; Claude publishes the copy at $12.
 
 ## Kill rule
+**2026-11-30 note:** the rule in force is the later one in `status.md`: kill on 2026-12-11 (end of the 45-day trial) unless a sale is traced. The 60-day text below, and the older account, ledger-file and publishing steps above, are the original proposal.
+
 After 60 days live, if sales minus fees are below $20 total, retire it.
 
 Sources: [Gumroad fees 2026](https://www.wearefounders.uk/gumroad-fees-2026-what-sellers-actually-pay-per-sale/) · [Etsy 2026 rules and fees](https://www.selfemployed.com/news/etsy-seller-ai-disclosure-fees-2026/) · [Example Etsy trading journal listing](https://www.etsy.com/listing/1775441137)

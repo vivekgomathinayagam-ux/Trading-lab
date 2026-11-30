@@ -53,4 +53,7 @@ A result of 0 means the trade is too big for your rule. Skip it or choose a narr
 
 The **Trader Toolkit** ($12, built with AI assistance) includes a risk and position-size calculator covering long options and all four vertical spread types with a risk-limit check, plus a trade journal with R-multiple stats and a trading-plan checklist pack: https://vivekgo8.gumroad.com/l/aobhdm
 
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
 A free browser version of the basic calculator is in `options-position-size-calculator.html`.

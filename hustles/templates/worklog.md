@@ -191,3 +191,12 @@
 - No price, title or cover change; no new free page (no channel would show it to anyone).
 - Third experiment: not started. Every channel found needs an account step, posting that terms bar, or Gumroad publishing by hand.
 - Cadence: the switch to Tue/Fri was refused (a scheduled run cannot change scheduled tasks without approval); stays daily.
+
+## 2026-11-30 (cloud run)
+- Measure: no new City Hall answers for hustles; Gmail disconnected; Drive search for "gumroad" empty; no Gumroad connector in the registry search; web search did not surface the product; no Gumroad page opened. GitHub, 14 days to Nov 28: 55 views / 6 unique, no referrers, none of the free pages in the top 10 paths (one unique visitor opened the hustles folder); 10,462 clones / 1,979 unique, source not shown (71 workflow runs in the window; the bot also fetches). Repo public, 0 stars, 0 forks, Pages off. Ledger unchanged, nothing estimated. Day 35 of 45.
+- Traffic was read with `gh api` on this repo: this run's session rules allow REST calls there and the task names repo traffic (the 11-26 line saying otherwise reflected that session's rules).
+- Honesty change (one change, 29 pages): every free page that links to the store now says the files on sale are an older version with known input faults and that the corrected files are not uploaded. The cheat sheet no longer attaches its "calculations checked" line to what is on sale. Calculator page opened in headless Chromium at 375 px: no script errors, no sideways scroll, default result 2 contracts. Remove the notes (marker `stale-listing-note`) once the listing is updated.
+- Research: third-party sources describe an official Gumroad API and command-line tool; recorded as a route to check, not used (`hustles/PLATFORM_TERMS.md`).
+- Third experiment: not started. A new sales channel needs a new account (never made by Claude) or the Gumroad route, which is not cleared.
+- Schedule unchanged (daily); the Nov 29 refusal was not retried.
+- No title, price or cover change; no new free page.

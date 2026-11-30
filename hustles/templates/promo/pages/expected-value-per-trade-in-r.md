@@ -34,4 +34,7 @@ Win rate 45%, R:R 2: EV = 0.45 x 2 - 0.55 = +0.35R. With 1R = $50, that is +17.5
 ## Get the inputs from your own trades
 The **Trader Toolkit** ($12, built with AI assistance) has a journal that computes your win rate, average R, expectancy, profit factor and drawdown from your own trade log, and a calculator that checks a trade's max loss against your risk limit: https://vivekgo8.gumroad.com/l/aobhdm
 
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
 Related free pages: breakeven win rate by reward-to-risk, profit factor table, R-multiple expectancy explained, Kelly fraction table.

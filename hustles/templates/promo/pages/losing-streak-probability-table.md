@@ -42,4 +42,7 @@ A streak that looks "impossible" is often ordinary. If you lose 5 in a row at 1R
 ## Track your own streaks
 The **Trader Toolkit** ($12, built with AI assistance) has a journal that shows your win rate, longest winning and losing streaks, drawdown and expectancy from your own trade log, and a calculator that checks each trade's max loss against your risk limit: https://vivekgo8.gumroad.com/l/aobhdm
 
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
 Related free pages: risk of ruin table, drawdown recovery (gain needed), expected value per trade in R, small-account position sizing.

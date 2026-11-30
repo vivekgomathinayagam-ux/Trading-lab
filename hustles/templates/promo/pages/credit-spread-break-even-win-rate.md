@@ -50,4 +50,7 @@ Max loss is also what a per-trade risk cap is tested against. With a $1,000 acco
 
 The **Trader Toolkit** ($12, built with AI assistance) has a position-size calculator that tests a vertical spread's max loss against your risk limit, and a journal that computes your actual win rate and expectancy from your own trades: https://vivekgo8.gumroad.com/l/aobhdm
 
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
 Related free pages: vertical spread max loss calculator, breakeven win rate by reward-to-risk, profit factor table, small-account options position sizing.

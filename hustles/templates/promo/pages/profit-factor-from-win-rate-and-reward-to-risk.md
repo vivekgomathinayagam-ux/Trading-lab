@@ -46,4 +46,7 @@ Check: 2:1 at 40% gives (0.4 x 2) / 0.6 = 1.33, and expectancy 0.4 x 2 - 0.6 = +
 
 The **Trader Toolkit** ($12, built with AI assistance) has a journal that calculates win rate, average R, expectancy, profit factor and drawdown from your own entries, plus a position-size calculator: https://vivekgo8.gumroad.com/l/aobhdm
 
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
 Related free pages: breakeven win rate, R-multiple and expectancy, risk-of-ruin table.

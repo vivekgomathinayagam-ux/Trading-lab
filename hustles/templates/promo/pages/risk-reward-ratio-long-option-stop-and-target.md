@@ -34,3 +34,6 @@ Two practical cautions: option premiums can gap through a stop, so real losses c
 ## Want it in a spreadsheet?
 
 The Trader Toolkit ($12, Gumroad) has an options risk and position-size calculator (long options and vertical spreads, with a risk-limit check) plus a trade journal with R-multiple stats, drawdown and streaks: https://vivekgo8.gumroad.com/l/aobhdm . Built with AI assistance; no results claims.
+
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.

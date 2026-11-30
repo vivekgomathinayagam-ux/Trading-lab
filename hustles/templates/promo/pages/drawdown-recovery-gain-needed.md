@@ -66,4 +66,7 @@ Check: 10 losses at 2% leave 0.98^10 = 0.8171, so down 18.3%, needing +22.4%.
 
 The **Trader Toolkit** ($12, built with AI assistance) has a journal that tracks your running equity, drawdown and streaks from your own trades, plus a position-size calculator that checks a trade's max loss against your risk limit: https://vivekgo8.gumroad.com/l/aobhdm
 
+<!-- stale-listing-note -->
+> Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
 Related free pages: risk-of-ruin table, daily loss limit and pre-trade checklist, small-account position sizing.
