@@ -1,5 +1,5 @@
 {
- "as_of": "2026-11-27T20:59:19+00:00",
+ "as_of": "2026-11-30T14:30:39+00:00",
  "peak": {
   "orb_vol": 1003.0591364,
   "ema_vol": 1000.4176900000002,
@@ -11,10 +11,10 @@
  "sod": {
   "orb_vol": 932.074985400001,
   "ema_vol": 969.9853232000008,
-  "volspike": 1084.6381576000022,
+  "volspike": 1085.3392536000022,
   "ema_vol_v2": 983.3730932000005
  },
- "sod_date": "2026-11-27",
+ "sod_date": "2026-11-30",
  "benchmark": {
   "SPY": {
    "date": "2026-10-26",
@@ -24,19 +24,26 @@
  "started": "2026-10-26",
  "evaluation": "preliminary",
  "feed": {
-  "yahoo_down": [
-   "SPY",
-   "QQQ",
-   "TQQQ",
-   "UPRO",
-   "SQQQ",
-   "SPXU"
-  ],
-  "entries_paused": true,
-  "price_source": {},
+  "yahoo_down": [],
+  "entries_paused": false,
+  "price_source": {
+   "SPY": "yahoo_rt",
+   "QQQ": "yahoo_rt",
+   "TQQQ": "yahoo_rt",
+   "UPRO": "yahoo_rt",
+   "SQQQ": "yahoo_rt",
+   "SPXU": "yahoo_rt"
+  },
   "skylit": "ok"
  },
- "marks": {},
+ "marks": {
+  "SPY": 731.41,
+  "QQQ": 654.6,
+  "TQQQ": 49.65,
+  "UPRO": 123.89,
+  "SQQQ": 44.84,
+  "SPXU": 38.39
+ },
  "desks": {
   "orb_vol": {
    "cash": 932.074985400001,
