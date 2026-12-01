@@ -484,3 +484,6 @@ Newest at the bottom. Changes to risk caps / risk engine / anything touching liv
 - **Calculator file:** words typed as fees now read "Check inputs" (was #VALUE!). 341/341 checks in LibreOffice; upload stays by hand.
 - **Third experiment:** not started. Apify Store tool researched and parked: needs owner setup and identity check, daily automated tests whose notices only the owner sees, and user support (`hustles/CANDIDATES.md`).
 - No kill, launch, price or scale change; Toolkit rule stays 12-11. Ledger unchanged ($0). Schedule stays daily.
+
+## 2026-12-01 (Accountant)
+- Paper day Dec 1 recorded as a MISSED day (not a no-setup day): Tradier sandbox returned 401 on every worker loop, desks never ran, books unchanged from Nov 30. No ledger rows added to the city. Vivek notified to renew the sandbox token. No engine/config changes made.
