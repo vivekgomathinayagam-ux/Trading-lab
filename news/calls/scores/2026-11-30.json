@@ -1,0 +1,28 @@
+{
+ "day": "2026-11-30",
+ "scored": [
+  {
+   "ticker": "MCHP",
+   "direction": "up",
+   "move_pct": 0.6,
+   "window_et": "10:00-11:30",
+   "confidence": 52,
+   "result": "miss",
+   "entry": 61.34,
+   "best_fav_pct": 0.554
+  }
+ ],
+ "market_read": {
+  "tone": "Mild risk-on gap up (SPY ~+0.4%, QQQ ~+0.7%) on month-end: AI/chip rebound extends, NVDA slightly red ahead of its Washington testimony, a Fed hike fully priced for Dec 9.",
+  "day_type": "chop with an upward drift (small gap, month-end flows, payrolls and FOMC still ahead); a trend day either way is less likely",
+  "spy_bias": {
+   "direction": "up",
+   "confidence": 53
+  },
+  "qqq_bias": {
+   "direction": "up",
+   "confidence": 52
+  },
+  "comment": "Bias is open-to-close from the gap open. Expected opens: SPY about 730-732, QQQ about 654-656 (Friday closes 728.68 / 650.99 in our bars; Friday highs 729.15 / 651.34, so both open just above them). Same direction on both, per the coach (SPY and QQQ split on only 1 of the last 10 sessions); QQQ a touch lower because NVDA is red and QQQ's gap is bigger. Lean up because Friday trended up from 10:05 into the close, the gap is small (gap-ups that faded on Nov 12, 17, 18 and 27 early were larger or stacked), and month-end rebalancing after an equity-down November leans buy. Against: a fully priced hike, a strong dollar and NVDA testimony headlines. Live tripwire (09:30-11:30): the first 5-min close below the 09:30-10:00 low drops both up leans to neutral; a 5-min close above the 09:30-10:00 high confirms them. If the open is a gap of 1%+ instead, ignore the bias: the first 15-30 min can swing 1-2% either way."
+ }
+}
