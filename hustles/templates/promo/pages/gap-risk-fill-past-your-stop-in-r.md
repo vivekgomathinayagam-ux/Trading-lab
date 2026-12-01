@@ -22,7 +22,7 @@ Tight stops are hit hardest: a 0.5% stop filled 1% past it loses 3.00R, while a 
 Account $10,000, risk 1% ($100) per trade, 2% stop on the underlying. Position size = $100 / 0.02 = $5,000. If the fill comes 3% past the stop, the loss is $5,000 x 5% = $250, or 2.50R and 2.5% of the account instead of 1%.
 
 ## Sizing for the gap you can't control
-If you want a gap of 3% past your stop to cost no more than 1% of the account ($100), the position can be at most $100 / 0.05 = $2,000 at that stop distance, not $5,000. Defined-risk positions (a long option or a vertical spread) cap the loss at the premium paid or the spread width, so their worst case is known before entry: see the vertical spread max-loss page.
+If you want a gap of 3% past your stop to cost no more than 1% of the account ($100), the position can be at most $100 / 0.05 = $2,000 at that stop distance, not $5,000. Defined-risk positions (a long option or a vertical spread) cap the loss (the premium or debit paid; for a credit spread, width minus credit; plus fees; assignment can complicate this), so the planned worst case is known before entry: see the vertical spread max-loss page.
 
 ## How to use it
 1. Look at your largest losses in your journal. Any loss over 1.5R usually means a stop was filled past its level.
@@ -36,3 +36,5 @@ The Trader Toolkit ($12, Gumroad) has a trade journal that records planned risk 
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
 
 Table computed by script; spot checks: 2% stop, 3% past = 2.50R; 0.5% stop, 1% past = 3.00R; $5,000 position loses $250.
+
+_Corrected 2026-12-01: the capped loss of a credit spread is width minus credit, not the width._

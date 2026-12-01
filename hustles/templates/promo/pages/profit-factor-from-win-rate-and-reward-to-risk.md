@@ -38,7 +38,7 @@ Check: 2:1 at 40% gives (0.4 x 2) / 0.6 = 1.33, and expectancy 0.4 x 2 - 0.6 = +
 ## Reading it honestly
 
 - These are idealized: every win and every loss the same size. Real trades vary, so use your own journal totals.
-- Fees lower profit factor. Subtract round-trip costs from gross profit and add them to gross loss before dividing.
+- Fees lower profit factor. Take each trade's result after its own round-trip fees, then add up the winners (gross profit) and the losers (gross loss). Each fee is counted once: example, 4 winners of $200 and 6 losers of $100 with $5 fees per trade give 780 / 630 = 1.24, a net of +$150. If your journal results already include fees, do not subtract them again.
 - A high profit factor from 15 trades says little. A few lucky trades can produce it.
 - Profit factor and win rate together beat either alone: 30% wins at 3:1 and 60% wins at 1:1 are different businesses.
 
@@ -50,3 +50,5 @@ The **Trader Toolkit** ($12, built with AI assistance) has a journal that calcul
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
 
 Related free pages: breakeven win rate, R-multiple and expectancy, risk-of-ruin table.
+
+_Corrected 2026-12-01: the fee instruction counted each fee twice._

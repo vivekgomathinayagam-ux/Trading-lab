@@ -200,3 +200,11 @@
 - Third experiment: not started. A new sales channel needs a new account (never made by Claude) or the Gumroad route, which is not cleared.
 - Schedule unchanged (daily); the Nov 29 refusal was not retried.
 - No title, price or cover change; no new free page.
+
+## 2026-12-01 (cloud run)
+- Measure: no new City Hall answers for hustles; Gmail disconnected; Drive search for "gumroad" empty; no Gumroad connector in the registry search; web search did not surface the product; no Gumroad page opened. GitHub, 14 days to Nov 30: 50 views / 6 unique, no referrers, no single free page among the top paths; 10,616 clones / 2,013 unique, source not shown. Repo public, 0 stars, 0 forks, Pages off. Ledger unchanged, nothing estimated. Day 36 of 45.
+- Independent audit of the free pages (a separate agent recalculated 27 .md pages and the CSV, 1,027 numeric comparisons; I re-checked the changed numbers by script). Real errors: the "Dollars to regain" column of the drawdown-recovery table was wrong in all 10 rows; the profit-factor page counted fees twice; "buyer enters below mid" (it is above); "5% risk halves the account more often than not" (one case of two); premium / delta described as recovering the premium (it is the move to double); trailing cushion "refills only on a new high"; naked puts called uncapped; two journal example rows labelled stop-based risk as max loss; short-strike side and 16% in the expected-move page; smaller wording, rounding and table-format faults. Earlier runs had recorded these tables as script-computed or hand-checked.
+- Fixed all of them, with a dated "Corrected" note on 20 pages. Free calculator now rejects a premium under 0.01 (it could show "Infinity" contracts).
+- Product fix: calculator file shows "Check inputs" for words typed as fees instead of #VALUE!. qa_workbooks.py 341/341, qa_cached.py 0 mismatches, qa_ooxml.py 0 problems on the three Toolkit files. Excel and Google Sheets not re-tested; plan and journal files unchanged.
+- Third experiment: researched an Apify Store tool; parked (owner setup, daily automated tests with owner-only notices, user support). `hustles/CANDIDATES.md`.
+- No title, price or cover change; no new free page. Schedule unchanged (daily).

@@ -43,7 +43,7 @@ Check: $1 wide, $0.30 credit: max profit $30, max loss $70, break-even = 70 / 10
 
 ## Two cautions
 - The break-even win rate is high for small credits. A 20%-of-width credit needs an 80% win rate just to break even, and the occasional full loss erases several wins.
-- Fees matter more on small credits. Commissions on four legs (open and close) can take a visible share of a $20 credit. Recompute with your broker's actual fees.
+- Fees matter more on small credits. Commissions on two legs, opened and closed (four fills), can take a visible share of a $20 credit. Recompute with your broker's actual fees.
 
 ## Check it against your own account limit
 Max loss is also what a per-trade risk cap is tested against. With a $1,000 account and a 5% cap ($50), a $1-wide spread with a $0.30 credit has a max loss of $70, which is over the cap: zero contracts fit. A $1-wide spread with a $0.55 credit has a max loss of $45, which fits one contract.
@@ -54,3 +54,5 @@ The **Trader Toolkit** ($12, built with AI assistance) has a position-size calcu
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
 
 Related free pages: vertical spread max loss calculator, breakeven win rate by reward-to-risk, profit factor table, small-account options position sizing.
+
+_Corrected 2026-12-01: two legs and four fills, not four legs._

@@ -44,7 +44,7 @@ l=recalc(CALC,"bd",{("Account","B3"):70000,("Account","B4"):0.01,(L,"B3"):0.07,(
 check("boundary n",l["B17"].value,100); check("boundary fits",l["B16"].value,"Yes")
 # bad inputs must never say Yes or give a contract count
 bad_long={"blank premium":{(L,"B3"):None},"zero contracts":{(L,"B4"):0},"half contract":{(L,"B4"):1.5},"blank mult":{(L,"B5"):None},
- "negative fees":{(L,"B6"):-1},"blank strike":{(L,"B8"):None},"text premium":{(L,"B3"):"abc"},"bad type":{(L,"B7"):"x"}}
+ "negative fees":{(L,"B6"):-1},"blank strike":{(L,"B8"):None},"text premium":{(L,"B3"):"abc"},"bad type":{(L,"B7"):"x"},"text fees":{(L,"B6"):"two"}}
 for k,e in bad_long.items():
     w=recalc(CALC,"bl"+str(abs(hash(k))),e); l=w[L]
     check(k+" fits",str(l["B16"].value).startswith("Check inputs: "),True)
@@ -52,7 +52,7 @@ for k,e in bad_long.items():
     check(k+" errors",errors(w),[])
 bad_v={"blank price":{(V,"B6"):None},"zero contracts":{(V,"B7"):0},"blank strikes":{(V,"B4"):None,(V,"B5"):None},
  "reversed debit":{(V,"B4"):505,(V,"B5"):500},"reversed credit":{(V,"B3"):"Bull put (credit)",(V,"B4"):505,(V,"B5"):500},
- "credit over width":{(V,"B3"):"Bear call (credit)",(V,"B6"):6.0},"debit over width":{(V,"B6"):5.0},"bad type":{(V,"B3"):"Condor"},"text strike":{(V,"B4"):"x"}}
+ "credit over width":{(V,"B3"):"Bear call (credit)",(V,"B6"):6.0},"debit over width":{(V,"B6"):5.0},"bad type":{(V,"B3"):"Condor"},"text strike":{(V,"B4"):"x"},"text fees":{(V,"B9"):"two"}}
 for k,e in bad_v.items():
     w=recalc(CALC,"bv"+str(abs(hash(k))),e); v=w[V]
     check("v "+k+" fits",str(v["B19"].value).startswith("Check inputs: "),True)

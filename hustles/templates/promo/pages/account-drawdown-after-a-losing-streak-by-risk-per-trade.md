@@ -21,8 +21,8 @@ Check by hand: 2% risk, 10 losses -> 0.98^10 = 0.817, so -18.3%. 5% risk, 5 loss
 
 ## How to use it
 - Pick the drawdown you could tolerate (for example a funded-account limit or a personal stop) and the losing streak you want to survive, then read off the largest risk per trade that stays inside it.
-- Compare with the losing-streak probability table: a streak of 8 is rare at a 50% win rate but not impossible over hundreds of trades.
-- Losses compound on a shrinking balance, so the drawdown is a little smaller than N x r.
+- Compare with the losing-streak probability table: at a 50% win rate, the chance of at least one run of 8 or more losses is about 17% in 100 trades and 44% in 300 (computed, assuming independent trades).
+- Losses compound on a shrinking balance, so the drawdown is smaller than N x r, and the gap grows with N and r (10% x 20 would be 200%; the compounded figure is 87.8%).
 
 ## Cautions
 - Assumes every loss costs the full planned risk. Gaps, slippage and fees can make a loss larger.
@@ -35,3 +35,5 @@ The **Trader Toolkit** ($12, built with AI assistance) has a calculator that che
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
 
 Related free pages: losing-streak probability table, drawdown recovery gain needed, risk of ruin table, small-account position sizing.
+
+_Corrected 2026-12-01: the streak-frequency and N x r remarks._

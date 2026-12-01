@@ -24,7 +24,7 @@ Check by hand: IV 20%, 1 day -> 20 x sqrt(1/365) = 20 x 0.0523 = 1.0%. IV 20%, 7
 
 ## Worked example
 
-A $500 stock with 20% IV and 7 days to expiry: 500 x 0.20 x 0.1385 = **$13.85**, so the priced one-sigma range is about $486 to $514. A short vertical spread whose short strike sits at $486 or lower is outside that range, with a rough 16% chance of being finished beyond it on that side (half of the roughly 32% outside the range).
+A $500 stock with 20% IV and 7 days to expiry: 500 x 0.20 x 0.1385 = **$13.85**, so the priced one-sigma range is about $486 to $514. Under the same normal assumption, the chance of the stock finishing below $486 is roughly 16% (half of the roughly 32% outside the range), so a put credit spread with its short strike at $486 or lower has at most about that chance of finishing below the short strike. The mirror case is a call credit spread with its short strike at $514 or higher.
 
 ## What it is good for
 - Placing strikes relative to the market's own priced range instead of a round number.
@@ -43,3 +43,5 @@ The **Trader Toolkit** ($12, built with AI assistance) has a calculator that che
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
 
 Related free pages: vertical spread max loss, credit spread break-even win rate, small-account position sizing, expected value per trade in R.
+
+_Corrected 2026-12-01: the short-strike example now names the spread side; 16% is a ceiling at those strikes._

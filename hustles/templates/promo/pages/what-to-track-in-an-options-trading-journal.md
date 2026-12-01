@@ -4,7 +4,7 @@ Arithmetic and record-keeping only. Not advice, not a signal, no prediction of r
 
 ## The 12 columns that matter
 
-1. Date and time in/out. 2. Underlying and contract (e.g. SPY 570 call, or a 570/575 put spread). 3. Direction and structure (long, debit spread, credit spread). 4. Entry price and exit price per contract. 5. Contracts. 6. Fees (commissions and regulatory fees, both ways). 7. **Planned max loss in dollars** (this is your "1R"). 8. Net P&L in dollars after fees. 9. **R-multiple** = net P&L / planned max loss. 10. Setup name (one label per rule you trade). 11. Followed the plan? (yes/no). 12. One line on what happened.
+1. Date and time in/out. 2. Underlying and contract (e.g. SPY 570 call, or a 570/575 put spread). 3. Direction and structure (long, debit spread, credit spread). 4. Entry price and exit price per share, as quoted (an option quoted at 1.25 costs $125 per contract). 5. Contracts. 6. Fees (commissions and regulatory fees, both ways). 7. **Planned max loss in dollars** (this is your "1R"). 8. Net P&L in dollars after fees. 9. **R-multiple** = net P&L / planned max loss. 10. Setup name (one label per rule you trade). 11. Followed the plan? (yes/no). 12. One line on what happened.
 
 Columns 7, 9 and 11 are the ones most journals skip, and they are what let you judge a setup instead of a day.
 
@@ -44,3 +44,5 @@ The **Trader Toolkit** ($12, built with AI assistance) has a journal that comput
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
 
 Related free pages: position-size cheat sheet, R-multiple and expectancy, daily loss limit and pre-trade checklist.
+
+_Corrected 2026-12-01: prices are logged per share, as quoted._

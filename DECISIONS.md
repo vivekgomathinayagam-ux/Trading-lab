@@ -478,3 +478,9 @@ Newest at the bottom. Changes to risk caps / risk engine / anything touching liv
 - **Third experiment:** not started. Any new sales channel needs a new account or the uncleared Gumroad route.
 - No kill, launch, price or scale change; Toolkit rule stays 12-11. Ledger unchanged ($0).
 - **Cadence:** stays daily; the schedule change refused on 11-29 was not retried (listed for Vivek in `hustles/BY_HAND.md`).
+
+## 2026-12-01 Hustle Department
+- **Free pages corrected** after an independent recalculation found real errors (one table column wrong in every row, a fee instruction that counted fees twice, several misstatements). Kept the pages up with dated "Corrected" notes. New rule for the department: a public number or claim is checked by a second, independent method before it is recorded as checked.
+- **Calculator file:** words typed as fees now read "Check inputs" (was #VALUE!). 341/341 checks in LibreOffice; upload stays by hand.
+- **Third experiment:** not started. Apify Store tool researched and parked: needs owner setup and identity check, daily automated tests whose notices only the owner sees, and user support (`hustles/CANDIDATES.md`).
+- No kill, launch, price or scale change; Toolkit rule stays 12-11. Ledger unchanged ($0). Schedule stays daily.

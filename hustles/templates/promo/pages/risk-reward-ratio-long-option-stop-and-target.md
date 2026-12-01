@@ -29,7 +29,7 @@ Premium $2.00 per share ($200 per contract). Stop at 25%: exit at $1.50, risk = 
 
 A high ratio is only half of the picture. The ratio sets the win rate you need just to break even: `breakeven win rate = 1 / (1 + ratio)`. At 3.00 that is 25% (before commissions and the bid-ask spread). At 1.00 it is 50%. Whether your setups actually win that often is something only your own journal can show.
 
-Two practical cautions: option premiums can gap through a stop, so real losses can exceed the planned stop; and wide bid-ask spreads on cheap options mean your real entry is already below the mid price, which lowers your real ratio.
+Two practical cautions: option premiums can gap through a stop, so real losses can exceed the planned stop; and wide bid-ask spreads on cheap options mean your real entry (the price you pay) is usually above the mid price and your exit below it, which lowers your real ratio.
 
 ## Want it in a spreadsheet?
 
@@ -37,3 +37,5 @@ The Trader Toolkit ($12, Gumroad) has an options risk and position-size calculat
 
 <!-- stale-listing-note -->
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
+_Corrected 2026-12-01: a buyer pays above the mid price, not below it._

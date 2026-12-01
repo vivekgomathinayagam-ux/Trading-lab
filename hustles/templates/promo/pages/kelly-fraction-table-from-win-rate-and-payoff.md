@@ -30,11 +30,12 @@ Check: 50% win rate, R = 2: f\* = 0.50 - 0.50 / 2 = 0.25, so 25%. 40% win rate, 
 Full Kelly assumes you know your true win rate and payoff. With a small sample you do not, and the formula is very sensitive to the estimate. Here is the same R = 2 case with a win rate that is a few points off:
 
 | True win rate | Full Kelly | Half Kelly | Quarter Kelly |
+|---|---|---|---|
 | 30% | 0 | 0 | 0 |
-| 35% | 2.5% | 1.2% | 0.6% |
+| 35% | 2.5% | 1.25% | 0.63% |
 | 40% | 10.0% | 5.0% | 2.5% |
-| 45% | 17.5% | 8.8% | 4.4% |
-| 50% | 25.0% | 12.5% | 6.2% |
+| 45% | 17.5% | 8.75% | 4.38% |
+| 50% | 25.0% | 12.5% | 6.25% |
 
 If you estimate 50% and the true rate is 40%, full Kelly would have you risking 25% per trade on a bet that is worth only 10%. Full Kelly also produces large drawdowns even when the edge is real. Both are reasons many people size far below it.
 

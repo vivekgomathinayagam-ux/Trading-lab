@@ -36,7 +36,7 @@ Check: 150 + 200 + 2 x 180 = $710, and 710 / 10,000 = 7.10%.
 
 ## Correlation caveat
 
-SPY, QQQ and SPX options tend to move together. In a sharp market move they can all lose at once, so many traders count same-direction index positions as one position when deciding how much total heat to allow. The table above is the worst case where all of them hit their stops together.
+SPY, QQQ and SPX options tend to move together. In a sharp market move they can all lose at once, so many traders count same-direction index positions as one position when deciding how much total heat to allow. The table above shows all of them taking their planned loss together. If a planned loss relies on a stop, that is not a hard worst case: a gap or slippage can take a position past it (see the gap-risk page).
 
 ## Setting a heat cap
 
@@ -48,3 +48,5 @@ The Trader Toolkit ($12, Gumroad) has an options risk and position-size calculat
 
 <!-- stale-listing-note -->
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
+_Corrected 2026-12-01: planned losses hit together are not a hard worst case when they rely on stops._

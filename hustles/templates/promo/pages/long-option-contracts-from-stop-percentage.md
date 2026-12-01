@@ -55,7 +55,7 @@ A result of **0 means the position does not fit your rule**. Choose a cheaper co
 - Tighter stops let more contracts fit, but tight stops on option premiums are hit by ordinary noise more often. The table sizes a loss; it says nothing about how often you will take it.
 - On a $1,000 account with a 5% rule, a $2.00 contract needs a stop of 25% or tighter just to fit once; a 100% stop leaves it at 0.
 - Add commissions to max loss before rounding down (see the break-even-with-fees page).
-- Selling options naked has no capped loss, so no table can size it.
+- This table does not cover selling naked options: a naked call's loss has no cap, and a naked put can lose many times the premium received (up to (strike - premium) x 100 per contract).
 
 ## Want it ready-made?
 
@@ -63,3 +63,5 @@ The **Trader Toolkit** ($12, built with AI assistance) has a risk and position-s
 
 <!-- stale-listing-note -->
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
+_Corrected 2026-12-01: the naked-option risk statement._

@@ -18,7 +18,7 @@ If the answer is 0, the trade is too big for your rule. Skip it or pick a cheape
 | Debit vertical (bull call, bear put) | net debit x 100 | (width - debit) x 100 | long strike +/- debit (call: plus, put: minus) |
 | Credit vertical (bull put, bear call) | (width - credit) x 100 | credit x 100 | short strike -/+ credit (put: minus, call: plus) |
 
-Add commissions and fees per contract to max loss if your broker charges them. Never sell naked options: their loss has no cap, so this sheet does not cover them.
+Add commissions and fees per contract to max loss if your broker charges them. Never sell naked options: a naked call's loss has no cap, and a naked put can lose many times the premium received (up to (strike - premium) x 100 per contract). This sheet does not cover them.
 
 ## Worked examples (made-up prices)
 
@@ -39,7 +39,7 @@ Account $10,000, risk rule 1%, dollar risk $100. A $30-risk trade fits 3 contrac
 
 ## Want it done for you?
 
-The **Options Day Trader Toolkit** includes two main spreadsheets: a risk and position-size calculator (long options and the four vertical spreads, with a "fits my limit" check and max contracts) and a trade journal (P&L, R-multiple, win rate, expectancy, profit factor, drawdown, streaks, calendar). $12 one time, .xlsx files, no subscription. The corrected version's calculations were checked in LibreOffice and Google Sheets, not in Excel itself.
+The **Options Day Trader Toolkit** includes two main spreadsheets: a risk and position-size calculator (long options and the four vertical spreads, with a "fits my limit" check and max contracts) and a trade journal (P&L, R-multiple, win rate, expectancy, profit factor, drawdown, streaks, calendar). $12 one time, .xlsx files, no subscription. This describes the corrected files, whose calculations were checked in LibreOffice and Google Sheets, not in Excel itself; they are not the files on sale yet (see the note below).
 
 https://vivekgo8.gumroad.com/l/aobhdm
 
@@ -47,3 +47,5 @@ https://vivekgo8.gumroad.com/l/aobhdm
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
 
 It is a record-keeping and arithmetic tool. It does not make anyone profitable.
+
+_Corrected 2026-12-01: the naked-option risk statement; clearer wording about which files were checked._

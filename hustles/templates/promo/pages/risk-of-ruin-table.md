@@ -29,7 +29,7 @@ Each trade risks a fixed % of current equity. A win pays `win size x risk`; a lo
 
 ## What the table shows
 
-- With **zero edge** (first row of each block, expectancy 0.00R), risking 1% almost never halves the account in 200 trades, but risking 5% does more often than not (43-55%), and 10% usually does (80%+).
+- With **zero edge** (the first two blocks, expectancy 0.00R), risking 1% almost never halves the account in 200 trades, risking 5% halves it in 43-55% of paths, and 10% usually does (80%+).
 - Even with a **positive edge** (+0.20R to +0.25R per trade), 10% risk per trade still halves the account 10-18% of the time. Position size, not only the strategy, decides survival.
 - This is why a per-trade cap such as 1-2% and a daily loss limit exist. See the position-size cheat sheet and the daily-loss-limit page.
 - A simulation with an assumed win rate is not your win rate. Log real trades and compute your own expectancy (see the R-multiple page).
@@ -40,3 +40,5 @@ The **Trader Toolkit** ($12, built with AI assistance) has a risk and position-s
 
 <!-- stale-listing-note -->
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
+_Corrected 2026-12-01: the zero-edge sentence misdescribed which rows it meant and overstated the 5% cases._

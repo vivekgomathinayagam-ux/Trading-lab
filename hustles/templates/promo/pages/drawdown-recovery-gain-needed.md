@@ -14,16 +14,16 @@ Losses and gains are not symmetric: a 50% loss needs a 100% gain.
 
 | Drawdown | Dollars lost | Balance left | Gain needed to recover | Dollars to regain |
 |---|---|---|---|---|
-| 5% | 50 | 950 | 5.3% | 53 |
-| 10% | 100 | 900 | 11.1% | 111 |
-| 15% | 150 | 850 | 17.6% | 176 |
-| 20% | 200 | 800 | 25.0% | 250 |
-| 25% | 250 | 750 | 33.3% | 333 |
-| 30% | 300 | 700 | 42.9% | 429 |
-| 40% | 400 | 600 | 66.7% | 667 |
-| 50% | 500 | 500 | 100.0% | 1,000 |
-| 60% | 600 | 400 | 150.0% | 1,500 |
-| 75% | 750 | 250 | 300.0% | 3,000 |
+| 5% | 50 | 950 | 5.3% | 50 |
+| 10% | 100 | 900 | 11.1% | 100 |
+| 15% | 150 | 850 | 17.6% | 150 |
+| 20% | 200 | 800 | 25.0% | 200 |
+| 25% | 250 | 750 | 33.3% | 250 |
+| 30% | 300 | 700 | 42.9% | 300 |
+| 40% | 400 | 600 | 66.7% | 400 |
+| 50% | 500 | 500 | 100.0% | 500 |
+| 60% | 600 | 400 | 150.0% | 600 |
+| 75% | 750 | 250 | 300.0% | 750 |
 
 Check: 20% down leaves $800; $800 x 1.25 = $1,000, so +25% is needed. 50% down leaves $500; $500 x 2 = $1,000, so +100%.
 
@@ -70,3 +70,5 @@ The **Trader Toolkit** ($12, built with AI assistance) has a journal that tracks
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
 
 Related free pages: risk-of-ruin table, daily loss limit and pre-trade checklist, small-account position sizing.
+
+_Corrected 2026-12-01: the "Dollars to regain" column was wrong in every row; it equals the dollars lost._

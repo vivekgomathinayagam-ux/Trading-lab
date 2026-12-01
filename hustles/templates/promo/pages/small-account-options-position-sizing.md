@@ -33,7 +33,7 @@ A result of **0 means the trade is too big for your rule**. Skip it or choose a 
 - On a $1,000 account with a 5% rule, a $50-max-loss spread fits **once**; a $100 one does not fit at all.
 - Cutting the risk rule to 1% on small accounts leaves almost every trade at 0. That is a signal to use a tighter structure or paper trade until the account grows, not to raise the percentage.
 - Remember to add commissions to max loss (see the break-even-with-fees page) before rounding down.
-- Never sell naked options: their loss has no cap, so no table can size them.
+- Never sell naked options: a naked call's loss has no cap, and a naked put can lose many times the premium received (up to (strike - premium) x 100 per contract). This table does not cover them.
 
 ## Want it ready-made?
 
@@ -41,3 +41,5 @@ The **Trader Toolkit** ($12, built with AI assistance) has a risk and position-s
 
 <!-- stale-listing-note -->
 > Before you buy (2026-11-30): our records show the files sold at that link are an older version with known input faults (for example, the calculator can say a trade fits when the premium is blank or the strikes are reversed). Corrected files have not been uploaded yet. This note stays until they are.
+
+_Corrected 2026-12-01: the naked-option risk statement._

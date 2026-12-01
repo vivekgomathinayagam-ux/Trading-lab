@@ -28,7 +28,7 @@ Win rate 45%, R:R 2: EV = 0.45 x 2 - 0.55 = +0.35R. With 1R = $50, that is +17.5
 
 ## Three cautions
 - The inputs come from your own trade history. Too few trades and the table is guesswork; 30 is a bare minimum and 100 or more is better.
-- Fees count. On a small account, commissions on a $50 risk can be a visible slice of 1R. Subtract them.
+- Fees count. On a small account, commissions on a $50 risk can be a visible slice of 1R. Subtract them, unless your journal results already include them.
 - Win rate and R:R move together. Tightening a target usually raises win rate and lowers R:R. Use the same trades to measure both.
 
 ## Get the inputs from your own trades
