@@ -1,6 +1,6 @@
 # Trading Floor day-trade lab
 
-Run 2026-12-01T02:14+00:00 · data: Yahoo Finance 1m (archived), 5m, 1d · spec: `strategies/daytrade/spec.md` (pre-registered)
+Run 2026-12-01T09:59+00:00 · data: Yahoo Finance 1m (archived), 5m, 1d · spec: `strategies/daytrade/spec.md` (pre-registered)
 
 **1-minute backtest window:** 2026-10-01 to 2026-11-30, 42 trading sessions after a 3-session warm-up. Each desk starts with $1,000, trades whole shares, risks 2.5% per trade (stop) to make 5% (target), at most one trade a day, flat by 15:55 ET.
 
@@ -36,11 +36,11 @@ Buy-and-hold over the same window: SPY -4.22%, QQQ -11.39%, TQQQ -36.05%, UPRO -
 |---|---|---|---|---|---|---|
 | ORB + volume | 12 | 41.7% | 0.185% | 1.33 | 2.02% | -5.5% |
 | EMA 9/21 + volume | 10 | 40.0% | -0.113% | 0.44 | -1.13% | -1.99% |
-| Volume spike | 29 | 51.7% | 0.268% | 1.73 | 7.7% | -7.4% |
+| Volume spike | 29 | 48.3% | 0.246% | 1.64 | 7.03% | -7.4% |
 | EMA 9/21 + volume v2 | 10 | 40.0% | -0.113% | 0.44 | -1.13% | -1.99% |
 | ORB (no volume filter) | 37 | 32.4% | 0.104% | 1.16 | 3.16% | -5.91% |
 | EMA 9/21 (no volume filter) | 30 | 30.0% | 0.008% | 1.01 | -0.18% | -5.73% |
-| Volume spike (2x) | 34 | 38.2% | 0.047% | 1.09 | 1.12% | -10.61% |
+| Volume spike (2x) | 34 | 35.3% | 0.028% | 1.05 | 0.48% | -10.61% |
 
 ## How realistic is +5% in one day? (daily bars since 2010)
 

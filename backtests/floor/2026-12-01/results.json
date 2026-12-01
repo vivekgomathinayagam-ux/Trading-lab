@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-01T02:14+00:00",
+ "run_at": "2026-12-01T09:59+00:00",
  "data_source": "Yahoo Finance 1m (archived), 5m, 1d",
  "bars_1m": {
   "SPY": 17357,
@@ -742,15 +742,15 @@
     "desk": "volspike",
     "label": "Volume spike",
     "trades": 29,
-    "win_rate_pct": 51.7,
-    "avg_win_pct": 1.23,
-    "avg_loss_pct": -0.76,
-    "expectancy_pct": 0.268,
-    "profit_factor": 1.73,
-    "total_return_pct": 7.7,
-    "end_equity": 1077.0,
+    "win_rate_pct": 48.3,
+    "avg_win_pct": 1.3,
+    "avg_loss_pct": -0.74,
+    "expectancy_pct": 0.246,
+    "profit_factor": 1.64,
+    "total_return_pct": 7.03,
+    "end_equity": 1070.33,
     "max_dd_pct": -7.4,
-    "sharpe_daily_ann": 2.86,
+    "sharpe_daily_ann": 2.65,
     "exits": {
      "eod": 26,
      "stop": 2,
@@ -758,8 +758,8 @@
     },
     "by_symbol": {
      "QQQ": {
-      "trades": 5,
-      "pnl_usd": 12.14
+      "trades": 4,
+      "pnl_usd": 10.09
      },
      "SPXU": {
       "trades": 14,
@@ -774,8 +774,8 @@
       "pnl_usd": 46.19
      },
      "TQQQ": {
-      "trades": 2,
-      "pnl_usd": -46.7
+      "trades": 3,
+      "pnl_usd": -51.32
      },
      "UPRO": {
       "trades": 3,
@@ -900,15 +900,15 @@
     "desk": "volspike_2x",
     "label": "Volume spike (2x)",
     "trades": 34,
-    "win_rate_pct": 38.2,
-    "avg_win_pct": 1.56,
-    "avg_loss_pct": -0.89,
-    "expectancy_pct": 0.047,
-    "profit_factor": 1.09,
-    "total_return_pct": 1.12,
-    "end_equity": 1011.22,
+    "win_rate_pct": 35.3,
+    "avg_win_pct": 1.67,
+    "avg_loss_pct": -0.87,
+    "expectancy_pct": 0.028,
+    "profit_factor": 1.05,
+    "total_return_pct": 0.48,
+    "end_equity": 1004.78,
     "max_dd_pct": -10.61,
-    "sharpe_daily_ann": 0.74,
+    "sharpe_daily_ann": 0.57,
     "exits": {
      "eod": 29,
      "stop": 3,
@@ -916,8 +916,8 @@
     },
     "by_symbol": {
      "QQQ": {
-      "trades": 7,
-      "pnl_usd": 3.38
+      "trades": 6,
+      "pnl_usd": 1.33
      },
      "SPXU": {
       "trades": 11,
@@ -932,8 +932,8 @@
       "pnl_usd": 46.19
      },
      "TQQQ": {
-      "trades": 3,
-      "pnl_usd": -54.09
+      "trades": 4,
+      "pnl_usd": -58.48
      },
      "UPRO": {
       "trades": 7,
