@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-01",
+  "written_at_pt": "05:58",
+  "author": "Newsie (scheduled pre-market run, file 9)",
+  "notes": "Scores 2 of 13 (15%, all in 50-65), well under the ~50% no-skill baseline, and MCHP missed by 0.05 pt yesterday, so: one call, confidence ~50, small target, window starts after the 10:00 ET data. Nov 30 (our bars): SPY O 731.83 / L 728.83 (10:33) / H 735.74 (15:52) / C 732.94; QQQ 655.78 / 653.39 / 661.76 / 658.26; dip to 10:33 then trend up, last 6 minutes gave back ~0.4%. Premarket (Unusual Whales 7:44 ET): SPY 736.92 (+0.5% vs 732.92), QQQ 663.92 (+0.9% vs 658.15), IWM +0.7%. Reuters (via WHTC): ES +0.63%, NQ +0.91%, Dow +0.27%. Drivers: AI/chip rebound extends (NVDA +4.2%, AMD and AVGO ~+3%, SOXX +3.3%, Cerebras +19.5%); crypto names up (MSTR +9.5%, COIN +7.3%, HOOD +7.8%); AMZN -1% on a $13B convertible offering. Macro: CME ~95% odds of a 25 bp HIKE Dec 9; 10y 4.95%; dollar near 20-month high; WTI ~$84, Brent ~$97 after OPEC+ failed to agree and Hormuz tanker attacks; VIX ~22. Single names seen, not called: RBRK -16.6% (beat and raise, sold anyway; not liquid enough for our rules), PCVX -7.5% (Phase 2 mixed), CPRT -4.5% to -7.5% (sources conflict), BE +10% (no catalyst found). Two of four news pages failed to load; analyst actions not obtained. ISM consensus 54.9 (prior 55.5) per one source only. No Skylit credits used.",
+  "calls": [
+    {
+      "ticker": "QQQ",
+      "direction": "down",
+      "move_pct": 0.4,
+      "window_et": "10:05-11:30",
+      "confidence": 50,
+      "catalyst": "No company catalyst: a fade of a stacked chip-led gap (QQQ +0.9% premarket on top of Monday's +1.45% Nasdaq close). Instrument: SQQQ or a defined-risk put.",
+      "macro_link": "10:00 ET ISM manufacturing + JOLTS + Bowman testimony with a Dec 9 hike ~95% priced and the 10y near 4.95%: a hot ISM prices-paid or strong JOLTS reinforces the hike and hits long-duration tech.",
+      "chart_note": "QQQ would open ~664, above Monday's 661.76 high, after a 653.39 -> 661.76 run. Gap-ups that stacked on a prior up day faded early on Nov 12, 17, 18 and 27; the smaller Nov 30 gap did not fade. Window starts 10:05 per the coach's ask (let the open and the 10:00 data settle).",
+      "volume_note": "Not measured premarket. Validate live: a fade on rising volume below the 09:30-10:00 low counts; a quiet drift down does not.",
+      "flow_note": "Not checked (no Skylit credits used).",
+      "sources": [
+        "https://unusualwhales.com/news/premarket-brief-stocks-rubrik-vaxcyte-copart-2026-12-01",
+        "https://whtc.com/2026/12/01/wall-st-futures-gain-as-ai-stocks-extend-recovery/"
+      ]
+    }
+  ],
+  "market_read": {
+    "tone": "Risk-on gap up (SPY ~+0.5%, QQQ ~+0.9%): AI/chip and crypto rebound extends into a hiking Fed, a strong dollar and $84 WTI.",
+    "day_type": "event-driven at 10:00 ET (ISM, JOLTS, Bowman), then chop; a trend day either way is possible but not my base case",
+    "spy_bias": {"direction": "down", "confidence": 51},
+    "qqq_bias": {"direction": "down", "confidence": 51},
+    "comment": "Bias is open-to-close from the gap open. Expected opens: SPY ~736-737, QQQ ~663-664, both above Monday's highs (735.74 / 661.76). Same direction on both. Lean slightly down because the gap stacks on Monday's strong day, the chip move is large (SOXX +3.3%, NVDA +4.2%) and three 10:00 events can reprice the Dec 9 hike; against it, the rebound has momentum, yesterday's up lean was right, and dip buyers bought the 10:33 low Monday. This is a coin flip; treat 51 as near-neutral. Tripwire (10:05-11:30): a 5-min close above the 09:30-10:00 high drops both down leans (trend-up day); a 5-min close below the 09:30-10:00 low confirms them. If SPY opens 1%+ away from 732.94, ignore the bias for the first 30 min."
+  },
+  "event_risk": [
+    "09:45 ET S&P Global US manufacturing PMI (final November): usual slot, not confirmed",
+    "10:00 ET ISM manufacturing (November), consensus 54.9 vs 55.5 prior per one source",
+    "10:00 ET JOLTS job openings (October), time per usual slot",
+    "10:00 ET Fed Vice Chair Bowman testifies to a House committee",
+    "Unscheduled: NVDA CEO closed-door House testimony today (headline risk for chips)",
+    "After close 16:05 ET: CRWD, MRVL, OKTA, NTAP earnings (no intraday effect)"
+  ],
+  "early_close_note": "Full session today, close 16:00 ET.",
+  "desk_flags": [
+    {"desk": "orb_vol", "flag": "caution", "reason": "Gap opens above Monday's high and three 10:00 ET events land just after the 09:30-09:45 range; a breakout before 10:00 can reverse on the data."},
+    {"desk": "ema_vol", "flag": "normal", "reason": "Data at 10:00 is a single spike risk, not a reason to skip; bias is near-neutral."},
+    {"desk": "volspike", "flag": "normal", "reason": "No clear reason to skip; a 10:00 data volume spike may trigger an entry, which is the desk's normal behavior."},
+    {"desk": "ema_vol_v2", "flag": "normal", "reason": "Same as ema_vol."}
+  ],
+  "sources": [
+    "https://unusualwhales.com/news/premarket-brief-stocks-rubrik-vaxcyte-copart-2026-12-01",
+    "https://whtc.com/2026/12/01/wall-st-futures-gain-as-ai-stocks-extend-recovery/",
+    "https://premarketdaily.com/2026/12/01/senate-hearing-puts-huang-under-the-spotlight-as-oil-surges/"
+  ]
+}
