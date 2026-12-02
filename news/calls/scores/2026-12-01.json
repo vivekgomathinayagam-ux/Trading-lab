@@ -1,0 +1,28 @@
+{
+ "day": "2026-12-01",
+ "scored": [
+  {
+   "ticker": "QQQ",
+   "direction": "down",
+   "move_pct": 0.4,
+   "window_et": "10:05-11:30",
+   "confidence": 50,
+   "result": "hit",
+   "entry": 663.31,
+   "best_fav_pct": 0.472
+  }
+ ],
+ "market_read": {
+  "tone": "Risk-on gap up (SPY ~+0.5%, QQQ ~+0.9%): AI/chip and crypto rebound extends into a hiking Fed, a strong dollar and $84 WTI.",
+  "day_type": "event-driven at 10:00 ET (ISM, JOLTS, Bowman), then chop; a trend day either way is possible but not my base case",
+  "spy_bias": {
+   "direction": "down",
+   "confidence": 51
+  },
+  "qqq_bias": {
+   "direction": "down",
+   "confidence": 51
+  },
+  "comment": "Bias is open-to-close from the gap open. Expected opens: SPY ~736-737, QQQ ~663-664, both above Monday's highs (735.74 / 661.76). Same direction on both. Lean slightly down because the gap stacks on Monday's strong day, the chip move is large (SOXX +3.3%, NVDA +4.2%) and three 10:00 events can reprice the Dec 9 hike; against it, the rebound has momentum, yesterday's up lean was right, and dip buyers bought the 10:33 low Monday. This is a coin flip; treat 51 as near-neutral. Tripwire (10:05-11:30): a 5-min close above the 09:30-10:00 high drops both down leans (trend-up day); a 5-min close below the 09:30-10:00 low confirms them. If SPY opens 1%+ away from 732.94, ignore the bias for the first 30 min."
+ }
+}
