@@ -487,3 +487,6 @@ Newest at the bottom. Changes to risk caps / risk engine / anything touching liv
 
 ## 2026-12-01 (Accountant)
 - Paper day Dec 1 recorded as a MISSED day (not a no-setup day): Tradier sandbox returned 401 on every worker loop, desks never ran, books unchanged from Nov 30. No ledger rows added to the city. Vivek notified to renew the sandbox token. No engine/config changes made.
+
+## 2026-12-02 (Accountant)
+- Paper bot still down: Tradier sandbox 401, second session missed (Dec 1 and 2). Books frozen at Nov 30; both days count as missed, not no-setup. No code, config or secret changed. Needs Vivek to retype a valid sandbox token in Railway and redeploy.
