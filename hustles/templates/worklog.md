@@ -208,3 +208,10 @@
 - Product fix: calculator file shows "Check inputs" for words typed as fees instead of #VALUE!. qa_workbooks.py 341/341, qa_cached.py 0 mismatches, qa_ooxml.py 0 problems on the three Toolkit files. Excel and Google Sheets not re-tested; plan and journal files unchanged.
 - Third experiment: researched an Apify Store tool; parked (owner setup, daily automated tests with owner-only notices, user support). `hustles/CANDIDATES.md`.
 - No title, price or cover change; no new free page. Schedule unchanged (daily).
+
+## 2026-12-02 (cloud run)
+- Measure: City Hall has no new answers on hustles (same 14 items as before); Gmail disconnected; no sales data reachable. GitHub, 14 days to Dec 1: 47 views / 6 unique, no referrers, Overview page only; 10,442 clones / 1,985 unique, source not shown. Ledger unchanged, nothing estimated, so no sale notice. Day 37 of 45.
+- Promote/build: nothing done. Every open route (Gumroad edits, community posts, new accounts) is barred by platform terms or needs Vivek by hand (`PLATFORM_TERMS.md`, `BY_HAND.md`); the 29 free pages already carry the stale-listing note. Making more pages with no channel to show them would add nothing; no price, title or cover change.
+- Third experiment: none started. No $0 idea found that a cloud run can publish without an account or banned automation (`CANDIDATES.md`).
+- Schedule: unchanged (daily). Tue/Fri applies only when everything is live and fully promoted, which is not true; the earlier refusal to change it was not retried.
+
