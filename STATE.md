@@ -36,6 +36,11 @@ With vs without the running-volume trades (BOARD Researcher 11-25; his list: 12 
 - Foundry batch 1 tested 6 trend/Fibonacci rules on 2 samples: all refuted (`research/foundry/batch1_REPORT.md`).
 - Waiting on Vivek: an Alpaca data key, and one bundled yes for the 4 paper-engine fixes.
 
+**Researcher as of 2026-12-02 ~16:30 PT (Wed build run, `research/foundry/batch10_REPORT.md`):**
+- **Bot:** still down for trading (Tradier sandbox `balances` 401). On today's redeploy the same token passed profile, quotes, option chains and the market clock; only `balances` fails, so an expired token is not proven: Vivek should check the sandbox account itself in Tradier (does `balances` work there?), then regenerate and retype the token if needed. Shipped tonight (paper-only, read-only): the heartbeat reads `degraded` until an in-hours loop succeeds (it showed `ok` through Dec 1-2), errors still push the ledger, and a late-bar log. Deployed 23:39 UTC, healthy, 4 desks loaded.
+- **Batch 10: 0 of 13 passed.** Gap days do not fix the day's extreme by 10:30 (44% vs 42% base, 1,149 days); trading from 10:30 with or against the gap ≤ 0; a no-against-gap filter helps no desk; same-bar tie choice (3x twin, SPXU) not significant; Flux lower first tags are not turns (LESSONS 65-67; 48's clause struck). Flux stamp alignment confirmed (64).
+- **News:** the Alpaca news history for our key starts 2026-04-29 (that was the "query bug"); `news-history` archives it to data. Newsie 3 of 15 calls (20%). Variants 1,237. Skylit 0 credits (104,993).
+
 **Researcher as of 2026-11-28 ~17:00 PT (Sat review run W48 + Month-1 report, `research/reports/2026-11-month1.md`, `research/weekly/2026-W48.md`, `research/foundry/batch9_REPORT.md`):**
 - **Month-1 verdict: no desk has an edge; none is live-ready.** Volume spike +8.53% on 24 trades, +0.355%/trade [−0.28, +1.04] (CI includes 0; without the 5 bad-volume trades +4.73% on 19); ORB −6.79% (13), EMA −3.00% (14), EMA v2 −1.66% (10); SPY hold −4.41%. Five-year replays of the same code are flat (LESSONS 49, 63). Re-derived independently from the raw ledger: all match.
 - Nothing retirable (only volspike has 20+ trades); all four keep their slots; ema_vol goes at 20 trades unless v2 is worse. Parity on the bot's bar log 13/13 (4 = known guard changes). Batch 9 (gap reclaim, regime ORB) 0 of 10 (LESSONS 61-62). Variants 1,211.
@@ -69,7 +74,8 @@ With vs without the running-volume trades (BOARD Researcher 11-25; his list: 12 
 
 **Researcher (previous) as of 2026-11-04 17:00 PT:** batch 2 + condor study 1: giveback trail, trend-day gate, reversal day, 1-day ±1σ condor refuted; 13:00 cutoff tentative (LESSONS 23).
 **Researcher (previous) as of 2026-10-31 16:30 PT:** Saturday review: no desk has an edge (2-5 trades each); parity 10/16; Oct 30 Yahoo froze at 14:44 ET and volspike's SPXU exit used a 74-min-old price (+$24.10 logged, ~+$9.27 real) -> PR #2 awaiting Vivek; Skylit pilot 2: no intraday GEX effect, variance premium in Tempest. Note `research/weekly/2026-W44.md`.
-**As of:** 2026-12-02 14:50 PT (Accountant: paper bot down a second day, books frozen at Nov 30).
+**As of:** 2026-12-02 ~16:30 PT (Researcher build run: batch 10 0 of 13; heartbeat `degraded` fix deployed; bot still cannot trade, only `balances` fails).
+**Earlier as-of:** 2026-12-02 14:50 PT (Accountant: paper bot down a second day, books frozen at Nov 30).
 **Earlier as-of:** 2026-12-02 ~09:00 PT (Wednesday Hustle run: hustles $0, day 37 of 45; no change possible, no sale; no trading, bot or desk change).
 **Earlier as-of:** 2026-12-01 ~09:20 PT (Tuesday Hustle run: hustles $0, day 36 of 45; errors in the public free pages corrected; no trading, bot or desk change).
 **Earlier as-of:** 2026-11-30 ~08:50 PT (Monday Hustle run: hustles $0, day 35 of 45; honesty note added to the 29 free pages; no trading, bot or desk change).
