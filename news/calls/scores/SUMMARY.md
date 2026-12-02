@@ -1,11 +1,11 @@
 # Newsie call scores (hit = called move reached before the same move the other way)
 
-Calls scored: 14
+Calls scored: 15
 
 | confidence | calls | hit | miss | none | hit rate (hit / hit+miss) |
 |---|---|---|---|---|---|
 | 0-50 | 0 | 0 | 0 | 0 | - |
-| 50-65 | 14 | 3 | 11 | 0 | 21% |
+| 50-65 | 15 | 3 | 12 | 0 | 20% |
 | 65-80 | 0 | 0 | 0 | 0 | - |
 | 80-100 | 0 | 0 | 0 | 0 | - |
 

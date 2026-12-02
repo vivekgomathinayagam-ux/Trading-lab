@@ -1,0 +1,28 @@
+{
+ "day": "2026-12-02",
+ "scored": [
+  {
+   "ticker": "SMH",
+   "direction": "down",
+   "move_pct": 0.5,
+   "window_et": "09:45-11:30",
+   "confidence": 52,
+   "result": "miss",
+   "entry": 456.61,
+   "best_fav_pct": 0.307
+  }
+ ],
+ "market_read": {
+  "tone": "Rotation, not risk-off: chips and AI infrastructure sell off after earnings (QQQ ~-0.5% premarket) while the Dow is up ~+0.5% and SPY is flat, under a 5% 10y and a strong dollar.",
+  "day_type": "chop for SPY (tech down offsets value/defensives up); trend down possible in QQQ/chips if the 09:30-10:00 low breaks; no major data inside the window (ADP is 08:15, before the open)",
+  "spy_bias": {
+   "direction": "neutral",
+   "confidence": 50
+  },
+  "qqq_bias": {
+   "direction": "down",
+   "confidence": 53
+  },
+  "comment": "Bias is open-to-close from the open. Expected opens: SPY ~739-740 (flat vs 739.14), QQQ ~665-667 (vs 670.01); futures overstated the gap yesterday, so expect the QQQ gap to be smaller than NQ suggests. SPY neutral on purpose: premarket SPY is +0.1% with DIA +0.5% and QQQ -0.5%, and I have no lean on which side wins the index; yesterday's coach note warned against neutral, but this is a true no-lean, not a hedge. QQQ down 53 because the weakness has a specific catalyst (chip earnings, Huang hearings, 5% 10y) rather than a stacked gap-up to fade; against it, the last two sessions were trend-up days from early lows and dip buyers have been active. Tripwire (09:45-11:30): a QQQ 5-min close above the 09:30-10:00 high drops the down lean; a 5-min close below the 09:30-10:00 low confirms it. If ADP at 08:15 is far from 75k consensus (prior 86k), the gap can change before the open; re-read the open, not the premarket."
+ }
+}
