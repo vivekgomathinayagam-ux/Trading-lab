@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "written_at_pt": "05:52",
+  "author": "Newsie (scheduled pre-market run, file 10)",
+  "notes": "Scores 3 of 14 (21%, all in 50-65), still well under the ~50% no-skill baseline; bias scoreboard Nov 18-Dec 1 is 4 of 8 on each index (coin flip). So: confidence held at ~50-52, small targets, one index-family call only. Coach lesson (Dec 1): premarket futures overstated the gap and on gap-UP days the low printed by 10:33 then trended up; I leaned down on two gap-up days that closed up. Today is the opposite setup: a chip-led gap DOWN in QQQ with the Dow up (rotation, not a broad gap). Dec 1 (our bars): SPY O 735.52 / H 740.24 / L 733.44 / C 739.14; QQQ O 661.37 / H 671.00 / L 659.50 / C 670.01, a trend-up day from an early low. Premarket (Unusual Whales 7:45 ET): SPY 739.62 (+0.1%), QQQ 666.51 (-0.5%), DIA +0.5%, IWM -0.1%. Reuters 5:10 ET: NQ -1.07%, ES -0.28%, YM +0.25% (another source has NQ -0.72%, ES -0.03%: conflict, indicative only). Drivers: AI/chip rebound reverses after earnings (MRVL -7 to -8%, CRDO -10%, MDB -12%, OKTA -5%, NTAP -5%) and NVDA ~-2.4%, AMD -4%, MU -3.7%, AVGO -2.2%, neoclouds -5%; Huang's 12-hour House hearing went badly and he testifies to Senate Banking Thursday. Macro: 10y back above 5% (no exact print), DXY ~105 (21-month high), USD/JPY >161, WTI ~$87.65, Brent ~$96; 50 bp hike odds for Dec 9 rose to ~10-12% (25 bp the base case). Buffett died Tuesday (BRK.B ~-1%). Gainers seen, not called: GTLB +26% (beat/raise; liquidity unverified), ARGX +15% (trial win), RKT +6.5% (S&P 500 add, effective Dec 4: index demand lands at Thursday's close, not in our window). VIX and bitcoin not obtained. Three of six news pages failed to load (CNBC, two Benzinga), so analyst actions are thin. No Skylit credits used.",
+  "calls": [
+    {
+      "ticker": "SMH",
+      "direction": "down",
+      "move_pct": 0.5,
+      "window_et": "09:45-11:30",
+      "confidence": 52,
+      "catalyst": "Semiconductor post-earnings selling: MRVL -7 to -8% (in-line revenue, Lumentum deal dilution worry), CRDO -10% (conservative margin guide), NVDA -2.4%, AMD -4%, MU -3.7%, AVGO -2.2% premarket. Instrument: SOXS or a defined-risk SMH put.",
+      "macro_link": "10y back above 5%, dollar at a 21-month high and 50 bp hike odds doubling hit long-duration chip names hardest; Huang's Senate Banking testimony Thursday keeps China/export-control headline risk on the group.",
+      "chart_note": "Chips gap down after a two-day rebound (Nov 30 and Dec 1 trend-up days; QQQ closed at 670.01 near its 671.00 high). Unlike the gap-UP fades I kept calling, this follows the gap direction with a group-specific catalyst. Failure case from my own record: on gap days the first 30-60 min reverses before the trend; window starts 09:45, not 09:40, and if SMH reclaims the 09:30-09:45 high on a 5-min close the call is likely dead.",
+      "volume_note": "Not measured premarket. Validate live: continuation should come with above-average 1-min volume on the break of the 09:30-09:45 low; a quiet drift lower is weaker evidence.",
+      "flow_note": "Not checked (no Skylit credits used).",
+      "sources": [
+        "https://unusualwhales.com/news/premarket-brief-stocks-mongodb-credo-marvell-2026-12-02",
+        "https://whtc.com/2026/12/02/nasdaq-futures-slip-as-ai-rebound-loses-momentum/",
+        "https://www.kucoin.com/news/flash/u-s-stock-futures-mixed-ahead-of-small-non-farm-payrolls-release"
+      ]
+    }
+  ],
+  "market_read": {
+    "tone": "Rotation, not risk-off: chips and AI infrastructure sell off after earnings (QQQ ~-0.5% premarket) while the Dow is up ~+0.5% and SPY is flat, under a 5% 10y and a strong dollar.",
+    "day_type": "chop for SPY (tech down offsets value/defensives up); trend down possible in QQQ/chips if the 09:30-10:00 low breaks; no major data inside the window (ADP is 08:15, before the open)",
+    "spy_bias": {"direction": "neutral", "confidence": 50},
+    "qqq_bias": {"direction": "down", "confidence": 53},
+    "comment": "Bias is open-to-close from the open. Expected opens: SPY ~739-740 (flat vs 739.14), QQQ ~665-667 (vs 670.01); futures overstated the gap yesterday, so expect the QQQ gap to be smaller than NQ suggests. SPY neutral on purpose: premarket SPY is +0.1% with DIA +0.5% and QQQ -0.5%, and I have no lean on which side wins the index; yesterday's coach note warned against neutral, but this is a true no-lean, not a hedge. QQQ down 53 because the weakness has a specific catalyst (chip earnings, Huang hearings, 5% 10y) rather than a stacked gap-up to fade; against it, the last two sessions were trend-up days from early lows and dip buyers have been active. Tripwire (09:45-11:30): a QQQ 5-min close above the 09:30-10:00 high drops the down lean; a 5-min close below the 09:30-10:00 low confirms it. If ADP at 08:15 is far from 75k consensus (prior 86k), the gap can change before the open; re-read the open, not the premarket."
+  },
+  "event_risk": [
+    "08:15 ET ADP November private payrolls (consensus 75k, prior 86k): before the open, sets the gap",
+    "10:30 ET EIA weekly crude inventories (oil-sensitive names; time converted from Beijing time, one source)",
+    "Unscheduled: Huang/NVDA export-control headlines ahead of Thursday's Senate Banking testimony",
+    "Unscheduled: government funding talks (continuing resolution before Dec 11) headlines",
+    "After close 16:05 ET: CRM, SNOW, ZS earnings (no intraday effect; one source lists them Thursday morning)"
+  ],
+  "early_close_note": "Full session today, close 16:00 ET.",
+  "desk_flags": [
+    {"desk": "orb_vol", "flag": "normal", "reason": "No data release in or just after the opening range (ADP is 08:15, pre-open); a chip-led gap down is an ordinary breakout setup. Note: the bot could not trade Dec 1 (Tradier sandbox 401); flags are moot until that is fixed."},
+    {"desk": "ema_vol", "flag": "normal", "reason": "No scheduled release inside the hold; EIA at 10:30 is not an index mover. QQQ down lean is mild (53)."},
+    {"desk": "volspike", "flag": "caution", "reason": "Entries are long-side; on a chip-led QQQ gap down an early spike can be a dead-cat bounce, and the coach asked for a flag when my fade/down call sits against a long-only desk. Caution, not sit_out: my down calls are 21% so far and the last two days trended up from early lows."},
+    {"desk": "ema_vol_v2", "flag": "normal", "reason": "Same as ema_vol."}
+  ],
+  "sources": [
+    "https://unusualwhales.com/news/premarket-brief-stocks-mongodb-credo-marvell-2026-12-02",
+    "https://whtc.com/2026/12/02/nasdaq-futures-slip-as-ai-rebound-loses-momentum/",
+    "https://www.kucoin.com/news/flash/u-s-stock-futures-mixed-ahead-of-small-non-farm-payrolls-release"
+  ]
+}
