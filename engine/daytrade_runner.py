@@ -296,6 +296,8 @@ class DayTradeRunner:
             for b in bars:
                 if self.last_t[s] is None or b.t > self.last_t[s]:
                     new.append((b.t, self.order[s], s, b, b.t == latest))
+                else:
+                    self.barlog.late(s, b, now, self.last_t[s])   # logging only (2026-12-02)
         # Fix 5: Yahoo failed -> value open positions with Skylit spot; pause all new entries.
         held = {d.pos.sym for d in self.desks.values() if d.pos}
         need = [s for s in down if s in held]

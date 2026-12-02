@@ -29,6 +29,7 @@ from engine.brokers import TradierBroker
 from engine.clock import is_close_window, is_market_hours, now_ny
 from engine.daytrade_runner import DayTradeRunner, enabled as daytrade_enabled
 from engine.datapush import DataPusher
+from engine.health import LoopHealth
 from engine.marketdata import YahooBars
 from engine.quotecheck import SkylitSpot
 from engine.ledger import Ledger
@@ -188,6 +189,7 @@ def main() -> int:
     pushed_close_for = None
     last_run: dict[str, float] = {}
     kill_alerted = st.kill_switch_on
+    health = LoopHealth()  # read-only: heartbeat status only (DECISIONS 2026-12-02)
 
     while True:
         loop_start = time.time()
@@ -237,9 +239,10 @@ def main() -> int:
                     "kill_switch_on": st.kill_switch_on, "paper_equity_start": st.paper_start_equity,
                     "positions": positions, "strategies": [s.status() for s in strategies],
                     "daytrade_desks": daytrade.status() if daytrade else []})
-            ledger.heartbeat("ok", {"market_open": in_hours, "mode": settings.mode,
-                                    "kill_switch_on": st.kill_switch_on,
-                                    "strategies": desk_names})
+            health.record_ok(t, in_hours)
+            ledger.heartbeat(health.status(), {"market_open": in_hours, "mode": settings.mode,
+                                               "kill_switch_on": st.kill_switch_on,
+                                               "strategies": desk_names, **health.fields()})
 
             since = loop_start - last_push
             due_in_hours = in_hours and since >= settings.snapshot_minutes * 60
@@ -253,8 +256,24 @@ def main() -> int:
                     pushed_close_for = t.date()
         except Exception as e:  # noqa: BLE001
             log.error("loop error: %s\n%s", e, traceback.format_exc())
-            ledger.heartbeat("error", {"error": str(e)})
-            alerts.send(f"Compound City bot loop error: {e}")
+            try:
+                te = now_ny()
+                ih = is_market_hours(te)
+            except Exception:  # noqa: BLE001
+                te, ih = None, False
+            if te is not None:
+                health.record_error(te, ih, str(e))
+            ledger.heartbeat("error", {"error": str(e), **health.fields()})
+            if health.should_alert() or not ih:
+                alerts.send(f"Compound City bot loop error (streak {health.fail_streak}): {e}")
+            # push the error heartbeat too, on the normal snapshot clock (before 2026-12-02 an
+            # in-hours error skipped the push, so the data branch only ever saw the off-hours 'ok')
+            try:
+                if time.time() - last_push >= settings.snapshot_minutes * 60:
+                    pusher.push_dir(ledger_dir, "ledger", "snapshot (loop error)")
+                    last_push = time.time()
+            except Exception as pe:  # noqa: BLE001
+                log.error("push after loop error failed: %s", pe)
         time.sleep(max(1.0, settings.loop_seconds - (time.time() - loop_start)))
 
 
