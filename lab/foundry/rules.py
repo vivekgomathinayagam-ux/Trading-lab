@@ -28,6 +28,10 @@ def load_bars(path: Path, clean_volume: bool = True) -> pd.DataFrame:
     d = pd.read_csv(path)
     d["t"] = pd.to_datetime(d["t"], utc=True).dt.tz_convert("America/New_York")
     d = d.set_index("t").sort_index()
+    # Yahoo off-minute placeholder rows (e.g. 11:53:29, o=h=l=c, volume 0): not bars (LESSONS 60; the bot drops
+    # them since 2026-11-28, the lab from 2026-12-02)
+    d = d[(d.index.second == 0) & (d.index.microsecond == 0)]
+    d = d[~d.index.duplicated(keep="last")]
     m = d.index.hour * 60 + d.index.minute
     d = d[(m >= 570) & (m < 960) & (d.index.dayofweek < 5)]
     d = d[["o", "h", "l", "c", "v"]].astype(float)

@@ -1,0 +1,37 @@
+# Alpaca (Benzinga) news archive for the news-scalper event study (research only; keys never printed).
+name: news-history
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "10 23 * * 0"       # Sundays 23:10 UTC
+permissions:
+  contents: write
+concurrency:
+  group: data-branch-writer
+  cancel-in-progress: false
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+      ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Restore the news archive from the data branch
+        run: |
+          mkdir -p research/news_archive
+          git fetch origin data --depth=1 || true
+          for f in $(git ls-tree --name-only origin/data research/news_archive/ 2>/dev/null); do
+            git show "origin/data:$f" > "research/news_archive/$(basename $f)"
+          done
+      - name: Fetch
+        timeout-minutes: 80
+        run: python -m lab.news.fetch_news research/news_archive 2026-04-01
+      - name: Save to the data branch
+        if: ${{ hashFiles('research/news_archive/*.jsonl.gz') != '' }}
+        run: bash scripts/save_to_data_branch.sh "news-history $(date -u +%Y-%m-%d)" research/news_archive:research/news_archive
