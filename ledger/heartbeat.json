@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T23:00:38+00:00",
+  "as_of": "2026-12-02T23:39:54+00:00",
   "status": "ok",
   "market_open": false,
   "mode": "paper",
@@ -9,5 +9,10 @@
     "ema_vol",
     "volspike",
     "ema_vol_v2"
-  ]
+  ],
+  "fail_streak": 0,
+  "errors_since_ok": 0,
+  "last_error": "",
+  "last_error_at": "",
+  "last_good_in_hours_at": ""
 }
