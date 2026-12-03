@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-03T17:10:54+00:00",
+  "as_of": "2026-12-03T17:26:54+00:00",
   "status": "error",
   "error": "401 Client Error:  for url: https://sandbox.tradier.com/v1/accounts/VA37036603/balances",
-  "fail_streak": 161,
-  "errors_since_ok": 161,
+  "fail_streak": 177,
+  "errors_since_ok": 177,
   "last_error": "401 Client Error:  for url: https://sandbox.tradier.com/v1/accounts/VA37036603/balances",
-  "last_error_at": "2026-12-03T12:10:54-05:00",
+  "last_error_at": "2026-12-03T12:26:54-05:00",
   "last_good_in_hours_at": ""
 }
