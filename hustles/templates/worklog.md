@@ -215,3 +215,7 @@
 - Third experiment: none started. No $0 idea found that a cloud run can publish without an account or banned automation (`CANDIDATES.md`).
 - Schedule: unchanged (daily). Tue/Fri applies only when everything is live and fully promoted, which is not true; the earlier refusal to change it was not retried.
 
+## 2026-12-03 (cloud run)
+- Measure: City Hall has no new answers on hustles; Gmail disconnected; Drive search for "gumroad" empty; no Gumroad page opened. GitHub, 14 days to Dec 2: 37 views / 5 unique, no referrers, no free page among the top paths; 9,772 clones / 1,893 unique, source not shown. Repo public, 0 stars, 0 forks, Pages off. Ledger unchanged, nothing estimated, so no sale notice. Day 38 of 45.
+- Check of the free pages: 36 relative links, 0 broken; all 29 pages that link to the store carry the stale-listing note.
+- No new page, product, title, price or cover change; no third experiment (nothing new makes a $0 channel available to a cloud run). Schedule unchanged (daily).
