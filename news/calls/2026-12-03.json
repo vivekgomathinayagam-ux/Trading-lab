@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-03",
+  "written_at_pt": "05:52",
+  "author": "Newsie (scheduled pre-market run, file 11)",
+  "notes": "Scores 3 of 15 (20%, all in 50-65), below the ~50% no-skill baseline, so confidence stays at 50-52 and only two single-stock calls, both starting after the 09:30-10:00 range and the 10:00 ISM print (coach asks Nov 20/21/23). No index call: Batch 10 found gap days do not fix the day's extreme by 10:30 and trading with or against the gap from 10:30 is <= 0 (LESSONS 65-67). Dec 2 close (our bars, 15:59 ET): SPY 738.85, QQQ 666.24. Premarket (Unusual Whales, 7:45 ET): SPY 730.00 (-1.2%), QQQ 657.65 (-1.3%), DIA 506.77 (-1.1%), IWM 274.89 (-0.8%). TradingKey (no clock time) had ES -0.67%, NQ -0.53% and Dow futures +0.7%, conflicting with UW's DIA -1.1%; I trust UW's later ETF prints. Drivers: bitcoin -11% to ~$52.9k (two-year low; MSTR ~-15%), ether -9%; CRM -9 to -11% (soft Q4 guide, AI monetization doubts); NVDA -2 to -3.6% before Huang's Senate Banking testimony on export controls (time not found; Senate hearings usually start 10:00 ET, unverified); VIX up ~5% (level not obtained). Gold +2.2% (~$3,741), silver +4%, WTI -2.1% (~$85), Brent -2.9% (~$93). Treasury Sec. Bessent comments on Iran 'Operation Economic Outcast' in a Benzinga headline (page did not load; effect on oil unclear, oil is down). Fed in blackout before the Dec 9 FOMC (a hike is expected); November payrolls Friday (~90k consensus). Other movers seen, not called: SNOW +4.6 to +8.7% (product revenue +45%, raised outlook), ZS +8.5%, FIVE +5%, NTSK +18%, HRL -7.3% (FY27 EPS guide $1.32-1.42 vs $1.57), DG -3.7%, KR -2.9% (raised guide + $2B buyback, mixed), CNM +13% (acquisition). 10y, DXY, VIX level not obtained. Three of six fetched pages failed (Benzinga, TechFlow, Swingfolio). No Skylit credits used.",
+  "calls": [
+    {
+      "ticker": "CRM",
+      "direction": "down",
+      "move_pct": 0.6,
+      "window_et": "10:05-11:30",
+      "confidence": 51,
+      "catalyst": "Q3 beat overshadowed by a soft Q4 outlook (cRPO guide ~9%) and doubts about AI monetization; -8.8% (UW 7:45 ET, $175.50) to -10.6% (TradingKey, $172.06) premarket. Instrument: defined-risk CRM put (no inverse ETF).",
+      "macro_link": "Broad risk-off (SPY -1.2% premarket, bitcoin -11%, VIX up) removes the bid for a software gap fill; Fed hike expected Dec 9 keeps long-duration software multiples under pressure.",
+      "chart_note": "Large guidance-driven gap down. Failure case from my record: gap days often bounce in the first 30-60 min, so the window starts 10:05 after the opening range and the 10:00 ISM print. If CRM reclaims its 09:30-10:00 high on a 5-min close, treat the call as dead.",
+      "volume_note": "Not measured premarket. Validate live: continuation should come on a break of the 09:30-10:00 low with above-average 1-min volume; a quiet drift is weaker.",
+      "flow_note": "Not checked (no Skylit credits used).",
+      "sources": [
+        "https://unusualwhales.com/news/premarket-brief-stocks-salesforce-hormel-snowflake-2026-12-03",
+        "https://www.tradingkey.com/analysis/stocks/us-stocks/262333276-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-tradingkey",
+        "https://www.marketscreener.com/news/salesforce-tumbles-snowflake-surges-as-investors-weigh-ai-payoffs-ce7851dddd80f123"
+      ]
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "up",
+      "move_pct": 0.6,
+      "window_et": "10:05-11:30",
+      "confidence": 50,
+      "catalyst": "Product revenue +45% and a raised outlook; +4.6% (UW 7:45 ET, $312.59) to +8.7% (TradingKey, $324.68) premarket. Instrument: buy the stock.",
+      "macro_link": "Idiosyncratic beat-and-raise against a risk-off tape: relative strength, but a falling market (SPY -1.2%) can drag it; confidence held at coin-flip for that reason.",
+      "chart_note": "Gap up on a fresh beat. Hold-the-gap test: the call needs SNOW to stay above its 09:30-10:00 low; a 5-min close under it kills the call. Window starts 10:05 to avoid the opening whipsaw and the 10:00 ISM.",
+      "volume_note": "Not measured premarket. Validate live: a break of the 09:30-10:00 high on rising volume confirms.",
+      "flow_note": "Not checked (no Skylit credits used).",
+      "sources": [
+        "https://unusualwhales.com/news/premarket-brief-stocks-salesforce-hormel-snowflake-2026-12-03",
+        "https://www.marketscreener.com/news/salesforce-tumbles-snowflake-surges-as-investors-weigh-ai-payoffs-ce7851dddd80f123"
+      ]
+    }
+  ],
+  "market_read": {
+    "tone": "Broad risk-off gap down (~-1.2% SPY, -1.3% QQQ premarket) led by a bitcoin crash, Salesforce and Nvidia before Huang's Senate testimony; gold up, oil down.",
+    "day_type": "event-driven: 10:00 ET ISM services and the likely 10:00 ET Huang hearing sit right on the end of the opening range; trend down only if the 09:30-10:00 low breaks after 10:00, otherwise gap-fill chop",
+    "spy_bias": {"direction": "down", "confidence": 51},
+    "qqq_bias": {"direction": "down", "confidence": 52},
+    "comment": "Bias is open-to-close from the open, and is a near coin-flip on purpose: my bias record is about 50%, and Batch 10 shows gap days carry no directional edge after the open. Lean down because the drivers (crypto deleveraging, CRM, NVDA hearing risk, hike expected Dec 9, payrolls tomorrow) are broad, not one sector, and on Nov 19-20 broad gap downs kept falling; against it, the Dec 1 and Dec 2 sessions both bottomed early (Dec 2 low 10:20-10:25) and recovered. QQQ slightly more than SPY because NVDA headline risk lands during the session. Expected opens: SPY ~728-733, QQQ ~655-660; jobless claims at 08:30 can move the gap. Tripwire (10:05-11:30): a 5-min close above the 09:30-10:00 high drops the down lean; a 5-min close below the 09:30-10:00 low confirms it."
+  },
+  "event_risk": [
+    "09:45 ET S&P Global US services PMI final (consensus 54.7)",
+    "10:00 ET ISM services, November (consensus 54.6, prior 54.5)",
+    "10:00 ET Factory orders, October (consensus +0.4%)",
+    "10:00 ET Jensen Huang Senate Banking testimony on export controls (start time NOT confirmed; 10:00 is the usual Senate start, headlines can hit NVDA/SMH/QQQ through the window)"
+  ],
+  "pre_open_note": "08:30 ET initial jobless claims (consensus ~190k, prior 189k): before the open, sets the gap. Friday Dec 4: November payrolls (~90k).",
+  "desk_flags": [
+    {"desk": "orb_vol", "flag": "caution", "reason": "ISM services and factory orders print at 10:00 ET, the end of the opening range this desk trades, and the Huang hearing likely starts then too; a breakout right at 10:00 can be a data whipsaw. Note: the bot may still be unable to trade (Tradier sandbox balances 401); flags are moot until fixed."},
+    {"desk": "ema_vol", "flag": "normal", "reason": "No release after 10:00 inside the hold; the 10:00 prints come before most of its entries."},
+    {"desk": "volspike", "flag": "caution", "reason": "10:00 ISM and the Huang hearing can create volume spikes that are headline noise, not flow; volspike's inverse-ETF entries since Nov 18 are 1 target and 4 losses, and a broad gap-down day invites those entries. Caution, not sit_out: my down leans are near coin-flip."},
+    {"desk": "ema_vol_v2", "flag": "normal", "reason": "Same as ema_vol."}
+  ],
+  "sources": [
+    "https://unusualwhales.com/news/premarket-brief-stocks-salesforce-hormel-snowflake-2026-12-03",
+    "https://www.tradingkey.com/analysis/stocks/us-stocks/262333276-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-tradingkey",
+    "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies",
+    "https://www.marketscreener.com/news/salesforce-tumbles-snowflake-surges-as-investors-weigh-ai-payoffs-ce7851dddd80f123",
+    "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+    "https://www.benzinga.com/markets/equities/26/12/63820994/stock-market-today-dow-sp-500-futures-decline-as-scott-bessent-touts-unequivocal-success-in-irans-operation-economic-outcast-crm-snow-mstr-in-focus"
+  ]
+}
