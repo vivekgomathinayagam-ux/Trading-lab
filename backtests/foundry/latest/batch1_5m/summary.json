@@ -69,34 +69,34 @@
    }
   },
   "F3_vwap_trend": {
-   "trades": 230,
-   "win": 0.248,
-   "exp_pct": -0.0049,
+   "trades": 232,
+   "win": 0.241,
+   "exp_pct": -0.0059,
    "ci": [
-    -0.0728,
-    0.0908
+    -0.0736,
+    0.0902
    ],
-   "pf": 0.96,
-   "exp_2x": -0.0509,
+   "pf": 0.95,
+   "exp_2x": -0.0519,
    "half1": -0.0406,
-   "half2": 0.0261,
+   "half2": 0.0238,
    "n1": 107,
-   "n2": 123,
-   "longs": 121,
+   "n2": 125,
+   "longs": 123,
    "shorts": 109,
-   "long_exp": -0.0429,
-   "short_exp": 0.0371,
-   "rand95": 0.0112,
-   "total_pct": -1.137,
+   "long_exp": -0.0431,
+   "short_exp": 0.0361,
+   "rand95": 0.012,
+   "total_pct": -1.365,
    "exits": {
-    "vwap": 189,
+    "vwap": 191,
     "eod": 37,
     "stop": 4
    },
-   "avg_bars": 14.4,
+   "avg_bars": 14.3,
    "by_sym": {
     "QQQ": -0.0033,
-    "SPY": -0.0067
+    "SPY": -0.0087
    }
   },
   "F4_trend_break": {
