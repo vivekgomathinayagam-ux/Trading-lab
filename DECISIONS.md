@@ -500,3 +500,6 @@ Newest at the bottom. Changes to risk caps / risk engine / anything touching liv
 - **Lab loader** (`lab/foundry/rules.load_bars`) drops Yahoo rows not on a whole minute, as the bot does since Nov 28. Alpaca archives have none; Yahoo-archive lab results move only where such rows existed (a few late-session minutes).
 - **News history:** the key's archive starts 2026-04-29 (LESSONS 68). New workflow `news-history` (Sundays + manual) archives Alpaca news monthly to `data:research/news_archive/`. Research only.
 
+
+## 2026-12-03 (Accountant)
+- Dec 3 recorded as a third MISSED paper day (Tradier sandbox 401). Found: the public data branch heartbeat shows the sandbox account number in `last_error`; logged under Known gaps, not fixed (engine/ untouched). City Hall task t-sandbox-401 posted.
