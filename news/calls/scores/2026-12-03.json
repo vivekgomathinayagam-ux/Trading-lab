@@ -1,0 +1,38 @@
+{
+ "day": "2026-12-03",
+ "scored": [
+  {
+   "ticker": "CRM",
+   "direction": "down",
+   "move_pct": 0.6,
+   "window_et": "10:05-11:30",
+   "confidence": 51,
+   "result": "miss",
+   "entry": 172.18,
+   "best_fav_pct": 0.494
+  },
+  {
+   "ticker": "SNOW",
+   "direction": "up",
+   "move_pct": 0.6,
+   "window_et": "10:05-11:30",
+   "confidence": 50,
+   "result": "hit",
+   "entry": 287.82,
+   "best_fav_pct": 0.726
+  }
+ ],
+ "market_read": {
+  "tone": "Broad risk-off gap down (~-1.2% SPY, -1.3% QQQ premarket) led by a bitcoin crash, Salesforce and Nvidia before Huang's Senate testimony; gold up, oil down.",
+  "day_type": "event-driven: 10:00 ET ISM services and the likely 10:00 ET Huang hearing sit right on the end of the opening range; trend down only if the 09:30-10:00 low breaks after 10:00, otherwise gap-fill chop",
+  "spy_bias": {
+   "direction": "down",
+   "confidence": 51
+  },
+  "qqq_bias": {
+   "direction": "down",
+   "confidence": 52
+  },
+  "comment": "Bias is open-to-close from the open, and is a near coin-flip on purpose: my bias record is about 50%, and Batch 10 shows gap days carry no directional edge after the open. Lean down because the drivers (crypto deleveraging, CRM, NVDA hearing risk, hike expected Dec 9, payrolls tomorrow) are broad, not one sector, and on Nov 19-20 broad gap downs kept falling; against it, the Dec 1 and Dec 2 sessions both bottomed early (Dec 2 low 10:20-10:25) and recovered. QQQ slightly more than SPY because NVDA headline risk lands during the session. Expected opens: SPY ~728-733, QQQ ~655-660; jobless claims at 08:30 can move the gap. Tripwire (10:05-11:30): a 5-min close above the 09:30-10:00 high drops the down lean; a 5-min close below the 09:30-10:00 low confirms it."
+ }
+}
