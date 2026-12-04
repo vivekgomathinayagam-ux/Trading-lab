@@ -178,3 +178,4 @@ This is the system's memory of what works, what doesn't, and why. Every lesson c
 
 ## Coach (2026-12-02)
 70. `tentative` **A first 5-min close outside the 09:30-10:00 range does not tell you where the day closes.** Newsie's live tripwire uses it. Yahoo 1-min archive Sep 28-Dec 2, SPY and QQQ, first such close between 10:00 and 11:29: price finished further in the break's direction on 38 of 81 (47%). Up breaks 17 of 42 (mean -0.04 / -0.24%), down breaks 21 of 39 (mean +0.35 / +0.58%, down-tape window, 24). Dec 2: QQQ's down break confirmed at 10:25, the day's low, then +1.1%. Consistent with 27 (ORB break, no edge). Descriptive, same-day SPY/QQQ pairs not independent: treat the tripwire as description, not confirmation. (coach 2026-12-02)
+   **Update 2026-12-03 (coach):** Dec 3 added two up breaks that did continue (QQQ 10:25 +0.44% to close, SPY 10:30 +0.31%, after a gap down): 40 of 83, up breaks 19 of 44. Still a coin flip; the lesson stands.

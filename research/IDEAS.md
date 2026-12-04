@@ -175,3 +175,4 @@ Rank by: expected edge × testability with our data ÷ cost.
 
 ## From the Coach, 2026-12-02 (hindsight lead only; the Researcher pre-registers)
 - [ ] **Stretched-entry cap against the Flux level, both sides.** Skip a desk entry when the underlying is already more than 1.5 inner half-widths beyond the level in the trade's direction (long: above; inverse ETF: below), using the point known at entry (`batch10.align_flux`). Compare taken vs skipped on the desks' own signals over the whole Flux archive and forward, against dropping the same number at random. Dec 2: volspike SPXU 10:25 was 1.8 under and never green. Counter-case: Nov 20 SPXU, the one target, was 1.21 under (kept by 1.5). n = 1 day; threshold picked in hindsight.
+  - Added 2026-12-03 (coach, replay): volspike TQQQ 11:02 was 2.56 half-widths over the QQQ level, -$8.20 (cap skips it, helps); volspike_2x UPRO 10:54 was 0.93 over SPY (cap keeps it, +$8.76). Now 2 days, both in hindsight.
