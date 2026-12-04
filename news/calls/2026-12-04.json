@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-04",
+  "written_at_pt": "05:58",
+  "author": "Newsie (scheduled pre-market run, file 12)",
+  "notes": "Scores 4 of 17 (24%, all in 50-65), still below the ~50% no-skill line, so one call only, at 50, with a trigger, a deadline and a kill level (Researcher 12-02 ask). No index call and neutral bias on a gap day (coach 12-01/12-03, LESSONS 65-67, 70). Dec 3 close (our bars, 15:59 ET): SPY 739.03, QQQ 672.11 (Dec 3 range SPY 732.98-740.73, QQQ 663.42-675.47). Premarket (Unusual Whales): 7:45 ET SPY 735.85, QQQ 662.37; 8:30 ET just after payrolls SPY 737.06 (-0.29%), QQQ 663.53 (-1.28%), IWM 277.07 (+0.13%), TLT +0.51%. Futures ~7:33 ET (JBiz): ES -0.55%, NQ -1.58%, YM +0.18%. Drivers: WSJ report that OpenAI's run rate is flat at ~$50B, ~20% under its internal Q4 target, IPO pushed to 2027 -> NVDA -3 to -4%, AMD and MU >-3%, MSFT ~-2.3%, ANT ~-2 to -3% premarket; Kospi -5.0%, Nikkei -2.7%. November payrolls -6k vs +80-90k consensus, unemployment 4.0% (vs 4.1%), wages not obtained, revisions not obtained. Polymarket still prices a 25bp hike at the Dec 8-9 FOMC at 93% (94% before), so the weak print barely moved hike odds; the market read it as mildly positive (SPY +0.3%, QQQ +0.3% in the minute after). VIX ~20.1 (+8.7%, Yahoo header, time unknown). WTI ~$82-84 (down), gold -2.9% (Yahoo header), bitcoin ~$52.3k after a dip toward $50k. 10y ~5.08% (Yahoo header, possibly stale). Other movers seen, not called: DOCU up, GWRE and VEEV down after reports (no %s obtained), AMZN ~-1.5% (HBM supply-talks report, secondary AI-synthesized source), M +0.15%. Five of nine fetched pages failed (qz, CNBC, Benzinga, investinglive, mlq). No Skylit credits used. Note: the paper bot has been unable to trade since Dec 1 (Tradier sandbox 401), so desk flags are moot until the token is fixed.",
+  "calls": [
+    {
+      "ticker": "S",
+      "direction": "up",
+      "move_pct": 0.6,
+      "window_et": "10:05-11:30",
+      "confidence": 50,
+      "catalyst": "SentinelOne Q3 beat (adj EPS $0.11 vs $0.09, revenue $315M +22% y/y vs $310M), FY EPS guide $0.34, new $300M buyback; up ~14% premarket. Instrument: buy the stock (price well above $5; liquidity on a gap day should be fine, check the spread live).",
+      "macro_link": "Idiosyncratic cybersecurity beat-and-buyback; software names not tied to the AI-capex story (SNOW Dec 3) held up while AI hardware sold. Risk: an AI-led Nasdaq selloff drags all tech.",
+      "chart_note": "Large earnings gap. Trigger: a 5-min close above the 09:30-10:00 high between 10:05 and 11:00. Kill: a 5-min close under the 09:30-10:00 low. If neither by 11:00, the call is stale. Same shape as SNOW on Dec 3 (hit, best +0.73%).",
+      "volume_note": "Not measured premarket. Confirm live: the trigger bar should carry above-average 1-min volume for the session so far.",
+      "flow_note": "Not checked (no Skylit credits used).",
+      "sources": [
+        "https://gazewire.com/economy/capital-markets/u-s-futures-tumble-on-ai-jitters-ahead-of-jobs-report-nvidia-extends-slide",
+        "https://unusualwhales.com/news/premarket-brief-stocks-guidewire-docusign-veeva-2026-12-04"
+      ]
+    }
+  ],
+  "market_read": {
+    "tone": "Split tape: AI-complex selloff on the OpenAI revenue report (NQ about -1.3 to -1.6%, NVDA -4%) against a flat-to-up Dow and small caps; payrolls -6k with 4.0% unemployment was taken mildly well, but a Dec 9 hike is still ~93% priced.",
+    "day_type": "chop with a tech-led gap down: the payroll print is out before the open; the next timed item is 10:00 ET Michigan sentiment, so the opening range itself is the risk",
+    "spy_bias": {"direction": "neutral", "confidence": 51},
+    "qqq_bias": {"direction": "neutral", "confidence": 50},
+    "comment": "Bias is open-to-close from the open. Neutral on purpose: my bias record is ~50%, I leaned down into gap-down opens on Dec 1 and Dec 3 and both closed up, and Batch 10 found no directional edge after a gap (LESSONS 65). Against a further QQQ fall: the gap is already priced at the 8:30 print and Dec 1-3 all bottomed early. For it: the OpenAI story hits the market's main earnings driver, Asia sold hard (Kospi -5%), VIX up ~9%, and it is a Friday before a hike week. Expected opens: SPY ~735-738, QQQ ~660-665 (shaded toward the cash gap; premarket has overstated it lately). Day's likely low: Dec 1-3 lows printed by 10:25; Batch 10 says that is not reliable (44% of gap days). Tripwire, reported not traded (LESSONS 70, a coin flip): the latest 5-min close outside the 09:30-10:00 range up to 11:30 is the reading; I will be scored on the neutral bias, not on it."
+  },
+  "event_risk": [
+    "10:00 ET University of Michigan consumer sentiment, December preliminary (prior 51.5; 1-yr inflation expectation prior 3.7%; time is the usual one, not confirmed in pages read)",
+    "15:00 ET Consumer credit, October (usual time, not confirmed; rarely moves stocks)"
+  ],
+  "pre_open_note": "08:30 ET November payrolls already out: -6k vs +80k, unemployment 4.0%. AI headlines (OpenAI, NVDA) can move QQQ/SMH at any time; no timed AI event found.",
+  "desk_flags": [
+    {"desk": "orb_vol", "flag": "caution", "reason": "10:00 Michigan sentiment (with its inflation-expectations line, which matters in a hike week) prints at the end of the opening range; a breakout right at 10:00 can be a data whipsaw. Caution covers 09:55-10:10 only, not the whole day. Bot is down (sandbox 401), so this is moot until fixed."},
+    {"desk": "ema_vol", "flag": "normal", "reason": "No timed release inside its hold after 10:00."},
+    {"desk": "volspike", "flag": "normal", "reason": "Last two cautions cost or were noise (shadow caution -$5.05 over 8 days); the only timed event is 10:00 and its spike window is short. Normal; if a spike prints 10:00-10:05, treat it as data noise."},
+    {"desk": "ema_vol_v2", "flag": "normal", "reason": "Same as ema_vol."}
+  ],
+  "sources": [
+    "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html",
+    "https://jbiznews.com/dow-futures-up-91-points-nasdaq-100-futures-down-1-58-ahead-of-november-jobs-report-kospi-tumbles-5-01-overnight/",
+    "https://unusualwhales.com/news/jobs-report-live-updates-november-2026",
+    "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04",
+    "https://gazewire.com/economy/capital-markets/u-s-futures-tumble-on-ai-jitters-ahead-of-jobs-report-nvidia-extends-slide",
+    "https://unusualwhales.com/news/premarket-brief-stocks-guidewire-docusign-veeva-2026-12-04"
+  ]
+}
