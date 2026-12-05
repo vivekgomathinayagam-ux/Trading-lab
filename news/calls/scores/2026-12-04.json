@@ -1,0 +1,28 @@
+{
+ "day": "2026-12-04",
+ "scored": [
+  {
+   "ticker": "S",
+   "direction": "up",
+   "move_pct": 0.6,
+   "window_et": "10:05-11:30",
+   "confidence": 50,
+   "result": "hit",
+   "entry": 30.34,
+   "best_fav_pct": 0.857
+  }
+ ],
+ "market_read": {
+  "tone": "Split tape: AI-complex selloff on the OpenAI revenue report (NQ about -1.3 to -1.6%, NVDA -4%) against a flat-to-up Dow and small caps; payrolls -6k with 4.0% unemployment was taken mildly well, but a Dec 9 hike is still ~93% priced.",
+  "day_type": "chop with a tech-led gap down: the payroll print is out before the open; the next timed item is 10:00 ET Michigan sentiment, so the opening range itself is the risk",
+  "spy_bias": {
+   "direction": "neutral",
+   "confidence": 51
+  },
+  "qqq_bias": {
+   "direction": "neutral",
+   "confidence": 50
+  },
+  "comment": "Bias is open-to-close from the open. Neutral on purpose: my bias record is ~50%, I leaned down into gap-down opens on Dec 1 and Dec 3 and both closed up, and Batch 10 found no directional edge after a gap (LESSONS 65). Against a further QQQ fall: the gap is already priced at the 8:30 print and Dec 1-3 all bottomed early. For it: the OpenAI story hits the market's main earnings driver, Asia sold hard (Kospi -5%), VIX up ~9%, and it is a Friday before a hike week. Expected opens: SPY ~735-738, QQQ ~660-665 (shaded toward the cash gap; premarket has overstated it lately). Day's likely low: Dec 1-3 lows printed by 10:25; Batch 10 says that is not reliable (44% of gap days). Tripwire, reported not traded (LESSONS 70, a coin flip): the latest 5-min close outside the 09:30-10:00 range up to 11:30 is the reading; I will be scored on the neutral bias, not on it."
+ }
+}
