@@ -1,225 +1,225 @@
 {
  "meta": {
-  "sessions": 62,
+  "sessions": 63,
   "first": "2026-09-08",
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "syms": "SPY,QQQ"
  },
  "rules": {
   "F1_cloud_ride": {
-   "trades": 271,
-   "win": 0.31,
-   "exp_pct": -0.0035,
+   "trades": 273,
+   "win": 0.319,
+   "exp_pct": 0.0002,
    "ci": [
-    -0.0849,
-    0.0924
+    -0.0819,
+    0.0947
    ],
-   "pf": 0.98,
-   "exp_2x": -0.0495,
-   "half1": -0.0418,
-   "half2": 0.0339,
+   "pf": 1.0,
+   "exp_2x": -0.0458,
+   "half1": -0.0414,
+   "half2": 0.0404,
    "n1": 134,
-   "n2": 137,
-   "longs": 153,
-   "shorts": 118,
-   "long_exp": -0.0713,
-   "short_exp": 0.0843,
-   "rand95": 0.0247,
-   "total_pct": -0.955,
+   "n2": 139,
+   "longs": 152,
+   "shorts": 121,
+   "long_exp": -0.0677,
+   "short_exp": 0.0856,
+   "rand95": 0.0271,
+   "total_pct": 0.06,
    "exits": {
     "cloud": 187,
-    "eod": 52,
+    "eod": 54,
     "stop": 32
    },
-   "avg_bars": 24.6,
+   "avg_bars": 24.9,
    "by_sym": {
-    "QQQ": 0.0082,
-    "SPY": -0.015
+    "QQQ": 0.0138,
+    "SPY": -0.013
    }
   },
   "F2_cloud_ride_tight": {
-   "trades": 365,
-   "win": 0.293,
-   "exp_pct": -0.0097,
+   "trades": 371,
+   "win": 0.296,
+   "exp_pct": -0.0055,
    "ci": [
-    -0.0542,
-    0.0347
+    -0.049,
+    0.042
    ],
-   "pf": 0.92,
-   "exp_2x": -0.0557,
-   "half1": -0.029,
-   "half2": 0.0099,
+   "pf": 0.96,
+   "exp_2x": -0.0515,
+   "half1": -0.0287,
+   "half2": 0.0174,
    "n1": 184,
-   "n2": 181,
+   "n2": 187,
    "longs": 180,
-   "shorts": 185,
-   "long_exp": -0.047,
-   "short_exp": 0.0266,
-   "rand95": -0.0122,
-   "total_pct": -3.53,
+   "shorts": 191,
+   "long_exp": -0.0379,
+   "short_exp": 0.0251,
+   "rand95": -0.0126,
+   "total_pct": -2.033,
    "exits": {
-    "cloud": 351,
-    "stop": 13,
+    "cloud": 358,
+    "stop": 12,
     "eod": 1
    },
-   "avg_bars": 8.8,
+   "avg_bars": 8.9,
    "by_sym": {
-    "QQQ": 0.0048,
-    "SPY": -0.0244
+    "QQQ": 0.0133,
+    "SPY": -0.0245
    }
   },
   "F3_vwap_trend": {
-   "trades": 234,
-   "win": 0.244,
-   "exp_pct": -0.0074,
+   "trades": 236,
+   "win": 0.258,
+   "exp_pct": 0.0007,
    "ci": [
-    -0.0729,
-    0.0825
+    -0.0657,
+    0.0914
    ],
-   "pf": 0.94,
-   "exp_2x": -0.0534,
-   "half1": -0.0437,
-   "half2": 0.0259,
+   "pf": 1.01,
+   "exp_2x": -0.0453,
+   "half1": -0.044,
+   "half2": 0.041,
    "n1": 112,
-   "n2": 122,
-   "longs": 123,
-   "shorts": 111,
-   "long_exp": -0.0431,
-   "short_exp": 0.0322,
-   "rand95": 0.0085,
-   "total_pct": -1.728,
+   "n2": 124,
+   "longs": 113,
+   "shorts": 123,
+   "long_exp": -0.0342,
+   "short_exp": 0.0326,
+   "rand95": 0.0131,
+   "total_pct": 0.155,
    "exits": {
-    "vwap": 193,
-    "eod": 37,
-    "stop": 4
+    "vwap": 187,
+    "eod": 44,
+    "stop": 5
    },
-   "avg_bars": 14.3,
+   "avg_bars": 15.1,
    "by_sym": {
-    "QQQ": -0.0062,
-    "SPY": -0.0087
+    "QQQ": 0.0155,
+    "SPY": -0.0137
    }
   },
   "F4_trend_break": {
-   "trades": 89,
-   "win": 0.404,
-   "exp_pct": -0.0234,
+   "trades": 96,
+   "win": 0.375,
+   "exp_pct": -0.0703,
    "ci": [
-    -0.1171,
-    0.0822
+    -0.1657,
+    0.0367
    ],
-   "pf": 0.86,
-   "exp_2x": -0.0694,
-   "half1": -0.0377,
-   "half2": -0.0034,
-   "n1": 52,
-   "n2": 37,
-   "longs": 42,
-   "shorts": 47,
-   "long_exp": -0.0183,
-   "short_exp": -0.028,
-   "rand95": 0.0968,
-   "total_pct": -2.085,
+   "pf": 0.63,
+   "exp_2x": -0.1163,
+   "half1": -0.0351,
+   "half2": -0.1102,
+   "n1": 51,
+   "n2": 45,
+   "longs": 47,
+   "shorts": 49,
+   "long_exp": -0.0822,
+   "short_exp": -0.0589,
+   "rand95": 0.075,
+   "total_pct": -6.75,
    "exits": {
-    "eod": 55,
-    "stop": 34
+    "eod": 54,
+    "stop": 42
    },
-   "avg_bars": 30.0,
+   "avg_bars": 27.5,
    "by_sym": {
-    "QQQ": 0.054,
-    "SPY": -0.0958
+    "QQQ": -0.0331,
+    "SPY": -0.106
    }
   },
   "F5_fib_618": {
-   "trades": 75,
-   "win": 0.467,
-   "exp_pct": -0.0561,
+   "trades": 78,
+   "win": 0.462,
+   "exp_pct": -0.0547,
    "ci": [
-    -0.1303,
-    0.0183
+    -0.1307,
+    0.0256
    ],
    "pf": 0.67,
-   "exp_2x": -0.1021,
-   "half1": -0.0612,
-   "half2": -0.0515,
-   "n1": 36,
-   "n2": 39,
-   "longs": 42,
-   "shorts": 33,
-   "long_exp": -0.0839,
-   "short_exp": -0.0208,
-   "rand95": 0.0646,
-   "total_pct": -4.209,
+   "exp_2x": -0.1007,
+   "half1": -0.0614,
+   "half2": -0.0487,
+   "n1": 37,
+   "n2": 41,
+   "longs": 44,
+   "shorts": 34,
+   "long_exp": -0.0862,
+   "short_exp": -0.0139,
+   "rand95": 0.0586,
+   "total_pct": -4.267,
    "exits": {
-    "target": 29,
-    "eod": 20,
-    "fib_stop": 18,
+    "target": 30,
+    "eod": 21,
+    "fib_stop": 19,
     "stop": 8
    },
-   "avg_bars": 17.3,
+   "avg_bars": 17.6,
    "by_sym": {
-    "QQQ": -0.0407,
-    "SPY": -0.0757
+    "QQQ": -0.0308,
+    "SPY": -0.0857
    }
   },
   "F6_fib_382": {
-   "trades": 108,
-   "win": 0.472,
-   "exp_pct": -0.0622,
+   "trades": 110,
+   "win": 0.491,
+   "exp_pct": -0.0518,
    "ci": [
-    -0.1168,
-    -0.0014
+    -0.1103,
+    0.0121
    ],
-   "pf": 0.59,
-   "exp_2x": -0.1082,
-   "half1": -0.0756,
-   "half2": -0.0484,
-   "n1": 55,
-   "n2": 53,
+   "pf": 0.65,
+   "exp_2x": -0.0978,
+   "half1": -0.0748,
+   "half2": -0.028,
+   "n1": 56,
+   "n2": 54,
    "longs": 54,
-   "shorts": 54,
-   "long_exp": -0.059,
-   "short_exp": -0.0655,
-   "rand95": 0.0346,
-   "total_pct": -6.722,
+   "shorts": 56,
+   "long_exp": -0.0578,
+   "short_exp": -0.0461,
+   "rand95": 0.0331,
+   "total_pct": -5.703,
    "exits": {
-    "target": 53,
-    "fib_stop": 29,
-    "eod": 14,
+    "target": 55,
+    "fib_stop": 28,
+    "eod": 15,
     "stop": 12
    },
-   "avg_bars": 12.6,
+   "avg_bars": 13.6,
    "by_sym": {
-    "QQQ": -0.071,
-    "SPY": -0.0517
+    "QQQ": -0.0574,
+    "SPY": -0.0452
    }
   },
   "C1_long_0945": {
-   "trades": 124,
-   "win": 0.476,
-   "exp_pct": -0.1339,
+   "trades": 126,
+   "win": 0.468,
+   "exp_pct": -0.1468,
    "ci": [
-    -0.3892,
-    0.1119
+    -0.3931,
+    0.105
    ],
-   "pf": 0.67,
-   "exp_2x": -0.1799,
+   "pf": 0.64,
+   "exp_2x": -0.1928,
    "half1": -0.0496,
-   "half2": -0.2181,
+   "half2": -0.2411,
    "n1": 62,
-   "n2": 62,
-   "longs": 124,
+   "n2": 64,
+   "longs": 126,
    "shorts": 0,
-   "long_exp": -0.1339,
+   "long_exp": -0.1468,
    "short_exp": null,
    "rand95": null,
-   "total_pct": -16.599,
+   "total_pct": -18.501,
    "exits": {
-    "eod": 124
+    "eod": 126
    },
    "avg_bars": 77.4,
    "by_sym": {
-    "QQQ": -0.1259,
-    "SPY": -0.1419
+    "QQQ": -0.1408,
+    "SPY": -0.1528
    }
   }
  }
