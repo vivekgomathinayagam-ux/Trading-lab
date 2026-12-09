@@ -1,18 +1,10 @@
 {
-  "as_of": "2026-12-09T14:00:55+00:00",
-  "status": "degraded",
-  "market_open": false,
-  "mode": "paper",
-  "kill_switch_on": false,
-  "strategies": [
-    "orb_vol",
-    "ema_vol",
-    "volspike",
-    "ema_vol_v2"
-  ],
-  "fail_streak": 1560,
-  "errors_since_ok": 1560,
+  "as_of": "2026-12-09T14:30:55+00:00",
+  "status": "error",
+  "error": "401 Client Error:  for url: https://sandbox.tradier.com/v1/accounts/VA37036603/balances",
+  "fail_streak": 1561,
+  "errors_since_ok": 1561,
   "last_error": "401 Client Error:  for url: https://sandbox.tradier.com/v1/accounts/VA37036603/balances",
-  "last_error_at": "2026-12-08T15:59:55-05:00",
+  "last_error_at": "2026-12-09T09:30:55-05:00",
   "last_good_in_hours_at": ""
 }
