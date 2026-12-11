@@ -59,6 +59,7 @@ ema_vol,QQQ,2026-12-04,1,-0.00491,down,-0.00491,False,False,-0.00491,False,False
 ema_vol,SPY,2026-12-07,1,-0.0018,V,-0.0018,False,False,-0.0018,False,False,-0.0018,False,False
 ema_vol,SPXU,2026-12-08,-1,-0.02023,V,-0.02023,False,False,-0.02023,False,False,-0.02023,False,False
 ema_vol,QQQ,2026-12-09,1,-0.00042,up,-0.00042,False,False,-0.00042,False,False,-0.00042,False,False
+ema_vol,SPXU,2026-12-10,-1,0.04948,down,0.04948,True,False,0.04948,True,False,0.04948,True,False
 volspike,SQQQ,2026-10-01,-1,-0.01697,V,-0.008731957100363785,True,True,-0.008731957100363785,True,True,-0.01697,False,False
 volspike,SPXU,2026-10-02,-1,-0.0007000000000000001,chop,0.00047216331919774923,True,True,0.00047216331919774923,True,True,-0.0007000000000000001,False,False
 volspike,SPXU,2026-10-05,-1,-0.02549,up,-0.02549,False,False,-0.02549,False,False,-0.02549,False,False
@@ -108,6 +109,7 @@ volspike,SPXU,2026-12-04,-1,0.00729,down,0.003920160664436789,True,True,0.003920
 volspike,SPXU,2026-12-07,-1,-0.00025,V,-0.00025,False,False,0.0013632013753370753,True,True,-0.00025,False,False
 volspike,SPXU,2026-12-08,-1,-0.01913,V,-0.01913,False,False,-0.01913,False,False,-0.01913,False,False
 volspike,UPRO,2026-12-09,1,-0.02549,V,-0.02549,False,False,-0.02549,False,False,-0.02549,False,False
+volspike,SPXU,2026-12-10,-1,0.04947,down,0.04947,True,False,0.04947,True,False,0.04947,True,False
 ema_vol_v2,UPRO,2026-10-02,1,-0.00166,chop,-0.00166,False,False,-0.00166,False,False,-0.00166,False,False
 ema_vol_v2,SPXU,2026-10-06,-1,0.00222,chop,0.00222,False,False,0.00222,False,False,0.00222,False,False
 ema_vol_v2,SPXU,2026-10-08,-1,0.00426,V,0.0069587265592883085,True,True,0.0069587265592883085,True,True,0.0069587265592883085,True,True
@@ -140,3 +142,4 @@ ema_vol_v2,QQQ,2026-12-04,1,-0.00491,down,-0.00491,False,False,-0.00491,False,Fa
 ema_vol_v2,SPY,2026-12-07,1,-0.0018,V,-0.0018,False,False,-0.0018,False,False,-0.0018,False,False
 ema_vol_v2,SPXU,2026-12-08,-1,-0.02023,V,-0.02023,False,False,-0.02023,False,False,-0.02023,False,False
 ema_vol_v2,QQQ,2026-12-09,1,-0.00042,up,-0.00042,False,False,-0.00042,False,False,-0.00042,False,False
+ema_vol_v2,SPXU,2026-12-10,-1,0.04948,down,0.04948,True,False,0.04948,True,False,0.04948,True,False
