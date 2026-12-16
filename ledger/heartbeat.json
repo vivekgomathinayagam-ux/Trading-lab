@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-16T15:34:57+00:00",
+  "as_of": "2026-12-16T15:50:57+00:00",
   "status": "error",
   "error": "401 Client Error: Unauthorized for url: https://sandbox.tradier.com/v1/accounts/VA37036603/balances",
-  "fail_streak": 3575,
-  "errors_since_ok": 3575,
+  "fail_streak": 3591,
+  "errors_since_ok": 3591,
   "last_error": "401 Client Error: Unauthorized for url: https://sandbox.tradier.com/v1/accounts/VA37036603/balances",
-  "last_error_at": "2026-12-16T10:34:57-05:00",
+  "last_error_at": "2026-12-16T10:50:57-05:00",
   "last_good_in_hours_at": ""
 }
