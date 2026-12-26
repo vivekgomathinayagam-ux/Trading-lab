@@ -1,6 +1,6 @@
 # Trading Floor day-trade lab
 
-Run 2026-12-25T01:28+00:00 · data: Yahoo Finance 1m (archived), 5m, 1d · spec: `strategies/daytrade/spec.md` (pre-registered)
+Run 2026-12-26T01:23+00:00 · data: Yahoo Finance 1m (archived), 5m, 1d · spec: `strategies/daytrade/spec.md` (pre-registered)
 
 **1-minute backtest window:** 2026-10-01 to 2026-12-24, 60 trading sessions after a 3-session warm-up. Each desk starts with $1,000, trades whole shares, risks 2.5% per trade (stop) to make 5% (target), at most one trade a day, flat by 15:55 ET.
 
@@ -30,28 +30,28 @@ Buy-and-hold over the same window: SPY -3.16%, QQQ -8.31%, TQQQ -30.92%, UPRO -1
 | EMA 9/21 (no volume filter) | 49 | -0.031% | -2.14% |
 | Volume spike (2x) | 60 | 0.274% | 16.47% |
 
-## Robustness check: 5-minute bars, 2026-10-30 to 2026-12-24 (39 sessions)
+## Robustness check: 5-minute bars, 2026-11-02 to 2026-12-24 (38 sessions)
 
 | Desk | Trades | Win rate | Expectancy / trade | Profit factor | Total return | Max drawdown |
 |---|---|---|---|---|---|---|
-| ORB + volume | 10 | 60.0% | 0.766% | 2.81 | 7.71% | -0.77% |
+| ORB + volume | 9 | 66.7% | 1.17% | 7.1 | 10.87% | -0.75% |
 | EMA 9/21 + volume | 4 | 75.0% | 0.132% | 16.53 | 0.53% | -0.03% |
-| Volume spike | 28 | 57.1% | 0.496% | 2.25 | 14.41% | -5.95% |
+| Volume spike | 27 | 59.3% | 0.607% | 2.9 | 17.32% | -5.93% |
 | EMA 9/21 + volume v2 | 4 | 75.0% | 0.132% | 16.53 | 0.53% | -0.03% |
-| ORB (no volume filter) | 39 | 38.5% | 0.165% | 1.27 | 5.81% | -7.53% |
+| ORB (no volume filter) | 38 | 39.5% | 0.183% | 1.3 | 6.37% | -7.56% |
 | EMA 9/21 (no volume filter) | 31 | 38.7% | 0.24% | 1.47 | 7.12% | -4.99% |
-| Volume spike (2x) | 34 | 47.1% | 0.158% | 1.28 | 4.99% | -8.2% |
+| Volume spike (2x) | 33 | 48.5% | 0.187% | 1.33 | 5.83% | -8.14% |
 
 ## How realistic is +5% in one day? (daily bars since 2010)
 
 | ETF | Days | Reached +5% above the open | Fell 2.5% below the open | Both on the same day | Closed +5% above the open |
 |---|---|---|---|---|---|
-| SPY | 4232 | 0.17% | 1.72% | 0.05% | 0.02% |
-| QQQ | 4232 | 0.19% | 3.66% | 0.07% | 0.09% |
-| TQQQ | 4232 | 6.83% | 31.12% | 1.51% | 3.83% |
-| UPRO | 4232 | 3.26% | 21.48% | 0.73% | 1.87% |
-| SQQQ | 4232 | 10.07% | 29.11% | 1.54% | 5.08% |
-| SPXU | 4232 | 5.79% | 18.88% | 0.71% | 2.86% |
+| SPY | 4233 | 0.17% | 1.72% | 0.05% | 0.02% |
+| QQQ | 4233 | 0.19% | 3.66% | 0.07% | 0.09% |
+| TQQQ | 4233 | 6.83% | 31.11% | 1.51% | 3.83% |
+| UPRO | 4233 | 3.26% | 21.47% | 0.73% | 1.87% |
+| SQQQ | 4233 | 10.06% | 29.1% | 1.54% | 5.08% |
+| SPXU | 4233 | 5.79% | 18.88% | 0.71% | 2.86% |
 
 ## Per-ETF breakdown (1-minute, paper desks)
 
