@@ -1,42 +1,42 @@
 {
- "run_at": "2026-12-31T01:46+00:00",
+ "run_at": "2027-01-01T01:57+00:00",
  "data_source": "Yahoo Finance 1m (archived), 5m, 1d",
  "bars_1m": {
-  "SPY": 25355,
-  "QQQ": 25383,
-  "TQQQ": 25383,
-  "UPRO": 24600,
-  "SQQQ": 25383,
-  "SPXU": 25025
+  "SPY": 25745,
+  "QQQ": 25773,
+  "TQQQ": 25773,
+  "UPRO": 24988,
+  "SQQQ": 25773,
+  "SPXU": 25415
  },
  "main_1m": {
-  "sessions": 63,
+  "sessions": 64,
   "first_day": "2026-10-01",
-  "last_day": "2026-12-30",
+  "last_day": "2026-12-31",
   "benchmark_pct": {
-   "SPY": -4.55,
-   "QQQ": -9.83,
-   "TQQQ": -34.37,
-   "UPRO": -17.98,
-   "SQQQ": 17.62,
-   "SPXU": 8.23
+   "SPY": -5.4,
+   "QQQ": -10.79,
+   "TQQQ": -36.52,
+   "UPRO": -20.28,
+   "SQQQ": 21.67,
+   "SPXU": 11.37
   },
   "desks": [
    {
     "desk": "orb_vol",
     "label": "ORB + volume",
-    "trades": 32,
-    "win_rate_pct": 34.4,
-    "avg_win_pct": 1.59,
+    "trades": 33,
+    "win_rate_pct": 36.4,
+    "avg_win_pct": 1.52,
     "avg_loss_pct": -0.8,
-    "expectancy_pct": 0.024,
-    "profit_factor": 1.05,
-    "total_return_pct": 0.4,
-    "end_equity": 1004.0,
+    "expectancy_pct": 0.044,
+    "profit_factor": 1.09,
+    "total_return_pct": 1.09,
+    "end_equity": 1010.93,
     "max_dd_pct": -7.73,
-    "sharpe_daily_ann": 0.3,
+    "sharpe_daily_ann": 0.45,
     "exits": {
-     "eod": 28,
+     "eod": 29,
      "stop": 3,
      "target": 1
     },
@@ -46,8 +46,8 @@
       "pnl_usd": -5.72
      },
      "SPXU": {
-      "trades": 8,
-      "pnl_usd": -22.33
+      "trades": 9,
+      "pnl_usd": -15.4
      },
      "SPY": {
       "trades": 4,
@@ -71,25 +71,25 @@
    {
     "desk": "ema_vol",
     "label": "EMA 9/21 + volume",
-    "trades": 43,
-    "win_rate_pct": 37.2,
-    "avg_win_pct": 1.06,
+    "trades": 44,
+    "win_rate_pct": 38.6,
+    "avg_win_pct": 1.01,
     "avg_loss_pct": -0.61,
-    "expectancy_pct": 0.014,
-    "profit_factor": 1.04,
-    "total_return_pct": 0.3,
-    "end_equity": 1003.04,
+    "expectancy_pct": 0.018,
+    "profit_factor": 1.05,
+    "total_return_pct": 0.46,
+    "end_equity": 1004.61,
     "max_dd_pct": -5.91,
-    "sharpe_daily_ann": 0.16,
+    "sharpe_daily_ann": 0.19,
     "exits": {
-     "eod": 41,
+     "eod": 42,
      "target": 1,
      "stop": 1
     },
     "by_symbol": {
      "QQQ": {
-      "trades": 3,
-      "pnl_usd": -8.27
+      "trades": 4,
+      "pnl_usd": -6.7
      },
      "SPXU": {
       "trades": 17,
@@ -117,18 +117,18 @@
    {
     "desk": "volspike",
     "label": "Volume spike",
-    "trades": 63,
-    "win_rate_pct": 49.2,
-    "avg_win_pct": 1.44,
+    "trades": 64,
+    "win_rate_pct": 50.0,
+    "avg_win_pct": 1.42,
     "avg_loss_pct": -0.91,
-    "expectancy_pct": 0.249,
-    "profit_factor": 1.54,
-    "total_return_pct": 15.97,
-    "end_equity": 1159.72,
+    "expectancy_pct": 0.256,
+    "profit_factor": 1.56,
+    "total_return_pct": 16.77,
+    "end_equity": 1167.72,
     "max_dd_pct": -9.38,
-    "sharpe_daily_ann": 2.64,
+    "sharpe_daily_ann": 2.72,
     "exits": {
-     "eod": 54,
+     "eod": 55,
      "stop": 6,
      "target": 3
     },
@@ -138,8 +138,8 @@
       "pnl_usd": -0.88
      },
      "SPXU": {
-      "trades": 23,
-      "pnl_usd": 153.97
+      "trades": 24,
+      "pnl_usd": 161.97
      },
      "SPY": {
       "trades": 7,
@@ -163,25 +163,25 @@
    {
     "desk": "ema_vol_v2",
     "label": "EMA 9/21 + volume v2",
-    "trades": 42,
-    "win_rate_pct": 38.1,
-    "avg_win_pct": 1.04,
+    "trades": 43,
+    "win_rate_pct": 39.5,
+    "avg_win_pct": 0.99,
     "avg_loss_pct": -0.55,
-    "expectancy_pct": 0.056,
-    "profit_factor": 1.16,
-    "total_return_pct": 2.08,
-    "end_equity": 1020.77,
+    "expectancy_pct": 0.058,
+    "profit_factor": 1.17,
+    "total_return_pct": 2.23,
+    "end_equity": 1022.34,
     "max_dd_pct": -6.1,
-    "sharpe_daily_ann": 0.61,
+    "sharpe_daily_ann": 0.64,
     "exits": {
-     "eod": 40,
+     "eod": 41,
      "target": 1,
      "stop": 1
     },
     "by_symbol": {
      "QQQ": {
-      "trades": 3,
-      "pnl_usd": -8.27
+      "trades": 4,
+      "pnl_usd": -6.7
      },
      "SPXU": {
       "trades": 14,
@@ -209,18 +209,18 @@
    {
     "desk": "orb_plain",
     "label": "ORB (no volume filter)",
-    "trades": 63,
-    "win_rate_pct": 38.1,
-    "avg_win_pct": 1.79,
+    "trades": 64,
+    "win_rate_pct": 39.1,
+    "avg_win_pct": 1.75,
     "avg_loss_pct": -0.93,
-    "expectancy_pct": 0.108,
-    "profit_factor": 1.19,
-    "total_return_pct": 5.94,
-    "end_equity": 1059.4,
+    "expectancy_pct": 0.119,
+    "profit_factor": 1.21,
+    "total_return_pct": 6.8,
+    "end_equity": 1068.04,
     "max_dd_pct": -6.64,
-    "sharpe_daily_ann": 1.06,
+    "sharpe_daily_ann": 1.16,
     "exits": {
-     "eod": 51,
+     "eod": 52,
      "stop": 8,
      "target": 4
     },
@@ -238,8 +238,8 @@
       "pnl_usd": -46.35
      },
      "SQQQ": {
-      "trades": 15,
-      "pnl_usd": -18.95
+      "trades": 16,
+      "pnl_usd": -10.3
      },
      "UPRO": {
       "trades": 5,
@@ -251,18 +251,18 @@
    {
     "desk": "ema_plain",
     "label": "EMA 9/21 (no volume filter)",
-    "trades": 52,
-    "win_rate_pct": 38.5,
-    "avg_win_pct": 1.55,
+    "trades": 53,
+    "win_rate_pct": 39.6,
+    "avg_win_pct": 1.52,
     "avg_loss_pct": -0.73,
-    "expectancy_pct": 0.147,
-    "profit_factor": 1.33,
-    "total_return_pct": 7.18,
-    "end_equity": 1071.84,
+    "expectancy_pct": 0.162,
+    "profit_factor": 1.37,
+    "total_return_pct": 8.18,
+    "end_equity": 1081.82,
     "max_dd_pct": -5.78,
-    "sharpe_daily_ann": 1.26,
+    "sharpe_daily_ann": 1.4,
     "exits": {
-     "eod": 46,
+     "eod": 47,
      "target": 3,
      "stop": 3
     },
@@ -283,6 +283,10 @@
       "trades": 10,
       "pnl_usd": -35.13
      },
+     "TQQQ": {
+      "trades": 1,
+      "pnl_usd": 9.98
+     },
      "UPRO": {
       "trades": 1,
       "pnl_usd": 17.34
@@ -293,18 +297,18 @@
    {
     "desk": "volspike_2x",
     "label": "Volume spike (2x)",
-    "trades": 63,
-    "win_rate_pct": 55.6,
+    "trades": 64,
+    "win_rate_pct": 54.7,
     "avg_win_pct": 1.64,
-    "avg_loss_pct": -1.19,
-    "expectancy_pct": 0.383,
-    "profit_factor": 1.72,
-    "total_return_pct": 25.67,
-    "end_equity": 1256.67,
+    "avg_loss_pct": -1.16,
+    "expectancy_pct": 0.371,
+    "profit_factor": 1.7,
+    "total_return_pct": 25.2,
+    "end_equity": 1252.0,
     "max_dd_pct": -7.08,
-    "sharpe_daily_ann": 3.24,
+    "sharpe_daily_ann": 3.17,
     "exits": {
-     "eod": 49,
+     "eod": 50,
      "stop": 9,
      "target": 5
     },
@@ -318,8 +322,8 @@
       "pnl_usd": 128.6
      },
      "SPY": {
-      "trades": 3,
-      "pnl_usd": 1.27
+      "trades": 4,
+      "pnl_usd": -3.4
      },
      "SQQQ": {
       "trades": 9,
@@ -339,33 +343,33 @@
   ]
  },
  "stress_1m": {
-  "sessions": 63,
+  "sessions": 64,
   "first_day": "2026-10-01",
-  "last_day": "2026-12-30",
+  "last_day": "2026-12-31",
   "benchmark_pct": {
-   "SPY": -4.55,
-   "QQQ": -9.83,
-   "TQQQ": -34.37,
-   "UPRO": -17.98,
-   "SQQQ": 17.62,
-   "SPXU": 8.23
+   "SPY": -5.4,
+   "QQQ": -10.79,
+   "TQQQ": -36.52,
+   "UPRO": -20.28,
+   "SQQQ": 21.67,
+   "SPXU": 11.37
   },
   "desks": [
    {
     "desk": "orb_vol",
     "label": "ORB + volume",
-    "trades": 32,
-    "win_rate_pct": 34.4,
-    "avg_win_pct": 1.45,
+    "trades": 33,
+    "win_rate_pct": 36.4,
+    "avg_win_pct": 1.37,
     "avg_loss_pct": -0.96,
-    "expectancy_pct": -0.136,
-    "profit_factor": 0.79,
-    "total_return_pct": -4.62,
-    "end_equity": 953.82,
+    "expectancy_pct": -0.117,
+    "profit_factor": 0.81,
+    "total_return_pct": -4.16,
+    "end_equity": 958.38,
     "max_dd_pct": -9.89,
-    "sharpe_daily_ann": -0.84,
+    "sharpe_daily_ann": -0.72,
     "exits": {
-     "eod": 28,
+     "eod": 29,
      "stop": 3,
      "target": 1
     },
@@ -375,8 +379,8 @@
       "pnl_usd": -7.46
      },
      "SPXU": {
-      "trades": 8,
-      "pnl_usd": -37.31
+      "trades": 9,
+      "pnl_usd": -32.75
      },
      "SPY": {
       "trades": 4,
@@ -400,25 +404,25 @@
    {
     "desk": "ema_vol",
     "label": "EMA 9/21 + volume",
-    "trades": 43,
-    "win_rate_pct": 30.2,
-    "avg_win_pct": 1.14,
+    "trades": 44,
+    "win_rate_pct": 31.8,
+    "avg_win_pct": 1.06,
     "avg_loss_pct": -0.68,
-    "expectancy_pct": -0.132,
-    "profit_factor": 0.72,
-    "total_return_pct": -5.81,
-    "end_equity": 941.9,
+    "expectancy_pct": -0.126,
+    "profit_factor": 0.73,
+    "total_return_pct": -5.71,
+    "end_equity": 942.94,
     "max_dd_pct": -10.01,
-    "sharpe_daily_ann": -1.41,
+    "sharpe_daily_ann": -1.37,
     "exits": {
-     "eod": 41,
+     "eod": 42,
      "target": 1,
      "stop": 1
     },
     "by_symbol": {
      "QQQ": {
-      "trades": 3,
-      "pnl_usd": -9.84
+      "trades": 4,
+      "pnl_usd": -8.8
      },
      "SPXU": {
       "trades": 17,
@@ -446,19 +450,19 @@
    {
     "desk": "volspike",
     "label": "Volume spike",
-    "trades": 63,
-    "win_rate_pct": 44.4,
-    "avg_win_pct": 1.44,
+    "trades": 64,
+    "win_rate_pct": 45.3,
+    "avg_win_pct": 1.4,
     "avg_loss_pct": -1.0,
-    "expectancy_pct": 0.083,
-    "profit_factor": 1.15,
-    "total_return_pct": 4.46,
-    "end_equity": 1044.65,
+    "expectancy_pct": 0.089,
+    "profit_factor": 1.16,
+    "total_return_pct": 4.98,
+    "end_equity": 1049.78,
     "max_dd_pct": -11.07,
-    "sharpe_daily_ann": 1.2,
+    "sharpe_daily_ann": 1.27,
     "exits": {
      "stop": 7,
-     "eod": 53,
+     "eod": 54,
      "target": 3
     },
     "by_symbol": {
@@ -467,8 +471,8 @@
       "pnl_usd": -3.11
      },
      "SPXU": {
-      "trades": 23,
-      "pnl_usd": 101.43
+      "trades": 24,
+      "pnl_usd": 106.56
      },
      "SPY": {
       "trades": 7,
@@ -492,25 +496,25 @@
    {
     "desk": "ema_vol_v2",
     "label": "EMA 9/21 + volume v2",
-    "trades": 42,
-    "win_rate_pct": 28.6,
-    "avg_win_pct": 1.19,
+    "trades": 43,
+    "win_rate_pct": 30.2,
+    "avg_win_pct": 1.11,
     "avg_loss_pct": -0.61,
-    "expectancy_pct": -0.098,
+    "expectancy_pct": -0.093,
     "profit_factor": 0.78,
-    "total_return_pct": -4.33,
-    "end_equity": 956.75,
+    "total_return_pct": -4.22,
+    "end_equity": 957.78,
     "max_dd_pct": -8.32,
-    "sharpe_daily_ann": -1.07,
+    "sharpe_daily_ann": -1.04,
     "exits": {
-     "eod": 40,
+     "eod": 41,
      "target": 1,
      "stop": 1
     },
     "by_symbol": {
      "QQQ": {
-      "trades": 3,
-      "pnl_usd": -9.84
+      "trades": 4,
+      "pnl_usd": -8.8
      },
      "SPXU": {
       "trades": 14,
@@ -538,18 +542,18 @@
    {
     "desk": "orb_plain",
     "label": "ORB (no volume filter)",
-    "trades": 63,
-    "win_rate_pct": 36.5,
-    "avg_win_pct": 1.74,
+    "trades": 64,
+    "win_rate_pct": 37.5,
+    "avg_win_pct": 1.69,
     "avg_loss_pct": -1.02,
-    "expectancy_pct": -0.012,
-    "profit_factor": 0.98,
-    "total_return_pct": -1.79,
-    "end_equity": 982.14,
+    "expectancy_pct": -0.002,
+    "profit_factor": 1.0,
+    "total_return_pct": -1.18,
+    "end_equity": 988.2,
     "max_dd_pct": -7.56,
-    "sharpe_daily_ann": 0.05,
+    "sharpe_daily_ann": 0.13,
     "exits": {
-     "eod": 51,
+     "eod": 52,
      "stop": 8,
      "target": 4
     },
@@ -567,8 +571,8 @@
       "pnl_usd": -56.27
      },
      "SQQQ": {
-      "trades": 15,
-      "pnl_usd": -40.99
+      "trades": 16,
+      "pnl_usd": -34.94
      },
      "UPRO": {
       "trades": 5,
@@ -580,18 +584,18 @@
    {
     "desk": "ema_plain",
     "label": "EMA 9/21 (no volume filter)",
-    "trades": 52,
-    "win_rate_pct": 38.5,
-    "avg_win_pct": 1.42,
+    "trades": 53,
+    "win_rate_pct": 39.6,
+    "avg_win_pct": 1.39,
     "avg_loss_pct": -0.85,
-    "expectancy_pct": 0.025,
-    "profit_factor": 1.05,
-    "total_return_pct": 0.64,
-    "end_equity": 1006.42,
+    "expectancy_pct": 0.039,
+    "profit_factor": 1.08,
+    "total_return_pct": 1.39,
+    "end_equity": 1013.93,
     "max_dd_pct": -8.5,
-    "sharpe_daily_ann": 0.2,
+    "sharpe_daily_ann": 0.33,
     "exits": {
-     "eod": 46,
+     "eod": 47,
      "target": 3,
      "stop": 3
     },
@@ -612,6 +616,10 @@
       "trades": 10,
       "pnl_usd": -49.32
      },
+     "TQQQ": {
+      "trades": 1,
+      "pnl_usd": 7.52
+     },
      "UPRO": {
       "trades": 1,
       "pnl_usd": 13.45
@@ -622,18 +630,18 @@
    {
     "desk": "volspike_2x",
     "label": "Volume spike (2x)",
-    "trades": 63,
-    "win_rate_pct": 49.2,
+    "trades": 64,
+    "win_rate_pct": 48.4,
     "avg_win_pct": 1.68,
-    "avg_loss_pct": -1.19,
-    "expectancy_pct": 0.224,
-    "profit_factor": 1.37,
-    "total_return_pct": 13.71,
-    "end_equity": 1137.13,
+    "avg_loss_pct": -1.17,
+    "expectancy_pct": 0.213,
+    "profit_factor": 1.35,
+    "total_return_pct": 13.19,
+    "end_equity": 1131.88,
     "max_dd_pct": -8.08,
-    "sharpe_daily_ann": 1.99,
+    "sharpe_daily_ann": 1.92,
     "exits": {
-     "eod": 49,
+     "eod": 50,
      "stop": 9,
      "target": 5
     },
@@ -647,8 +655,8 @@
       "pnl_usd": 79.94
      },
      "SPY": {
-      "trades": 3,
-      "pnl_usd": -0.55
+      "trades": 4,
+      "pnl_usd": -5.8
      },
      "SQQQ": {
       "trades": 9,
@@ -669,32 +677,31 @@
  },
  "check_5m": {
   "sessions": 38,
-  "first_day": "2026-11-05",
-  "last_day": "2026-12-30",
+  "first_day": "2026-11-06",
+  "last_day": "2026-12-31",
   "benchmark_pct": {
-   "SPY": -4.69,
-   "QQQ": -1.72,
-   "TQQQ": -13.51,
-   "UPRO": -17.16,
-   "SQQQ": -7.2,
-   "SPXU": 7.98
+   "SPY": -1.6,
+   "QQQ": 0.63,
+   "TQQQ": -5.1,
+   "UPRO": -8.32,
+   "SQQQ": -12.17,
+   "SPXU": -0.77
   },
   "desks": [
    {
     "desk": "orb_vol",
     "label": "ORB + volume",
-    "trades": 7,
-    "win_rate_pct": 71.4,
-    "avg_win_pct": 1.87,
-    "avg_loss_pct": -0.58,
-    "expectancy_pct": 1.168,
-    "profit_factor": 8.05,
-    "total_return_pct": 8.34,
-    "end_equity": 1083.38,
-    "max_dd_pct": -0.76,
-    "sharpe_daily_ann": 2.62,
+    "trades": 6,
+    "win_rate_pct": 66.7,
+    "avg_win_pct": 1.2,
+    "avg_loss_pct": -0.59,
+    "expectancy_pct": 0.605,
+    "profit_factor": 4.07,
+    "total_return_pct": 3.63,
+    "end_equity": 1036.29,
+    "max_dd_pct": -0.77,
+    "sharpe_daily_ann": 2.99,
     "exits": {
-     "target": 1,
      "eod": 6
     },
     "by_symbol": {
@@ -704,22 +711,18 @@
      },
      "SPXU": {
       "trades": 1,
-      "pnl_usd": -8.06
+      "pnl_usd": -7.75
      },
      "SPY": {
       "trades": 1,
       "pnl_usd": -4.16
-     },
-     "SQQQ": {
-      "trades": 1,
-      "pnl_usd": 47.4
      },
      "UPRO": {
       "trades": 1,
       "pnl_usd": 31.56
      }
     },
-    "targets_hit": 1
+    "targets_hit": 0
    },
    {
     "desk": "ema_vol",
@@ -733,7 +736,7 @@
     "total_return_pct": 1.54,
     "end_equity": 1015.45,
     "max_dd_pct": -0.03,
-    "sharpe_daily_ann": 3.16,
+    "sharpe_daily_ann": 2.95,
     "exits": {
      "eod": 4
     },
@@ -749,18 +752,17 @@
     "desk": "volspike",
     "label": "Volume spike",
     "trades": 24,
-    "win_rate_pct": 58.3,
-    "avg_win_pct": 1.62,
-    "avg_loss_pct": -0.81,
-    "expectancy_pct": 0.606,
-    "profit_factor": 2.8,
-    "total_return_pct": 15.24,
-    "end_equity": 1152.44,
-    "max_dd_pct": -6.09,
-    "sharpe_daily_ann": 3.59,
+    "win_rate_pct": 54.2,
+    "avg_win_pct": 1.41,
+    "avg_loss_pct": -0.74,
+    "expectancy_pct": 0.423,
+    "profit_factor": 2.25,
+    "total_return_pct": 10.41,
+    "end_equity": 1104.07,
+    "max_dd_pct": -5.94,
+    "sharpe_daily_ann": 3.66,
     "exits": {
-     "target": 1,
-     "eod": 21,
+     "eod": 22,
      "stop": 2
     },
     "by_symbol": {
@@ -770,26 +772,26 @@
      },
      "SPXU": {
       "trades": 8,
-      "pnl_usd": 90.72
+      "pnl_usd": 87.21
      },
      "SPY": {
       "trades": 1,
       "pnl_usd": -1.44
      },
      "SQQQ": {
-      "trades": 5,
-      "pnl_usd": 33.74
+      "trades": 4,
+      "pnl_usd": -13.06
      },
      "TQQQ": {
       "trades": 2,
-      "pnl_usd": -11.79
+      "pnl_usd": -11.23
      },
      "UPRO": {
-      "trades": 4,
-      "pnl_usd": 28.25
+      "trades": 5,
+      "pnl_usd": 29.63
      }
     },
-    "targets_hit": 1
+    "targets_hit": 0
    },
    {
     "desk": "ema_vol_v2",
@@ -803,7 +805,7 @@
     "total_return_pct": 1.54,
     "end_equity": 1015.45,
     "max_dd_pct": -0.03,
-    "sharpe_daily_ann": 3.16,
+    "sharpe_daily_ann": 2.95,
     "exits": {
      "eod": 4
     },
@@ -820,18 +822,18 @@
     "label": "ORB (no volume filter)",
     "trades": 38,
     "win_rate_pct": 47.4,
-    "avg_win_pct": 1.68,
-    "avg_loss_pct": -0.99,
-    "expectancy_pct": 0.276,
-    "profit_factor": 1.53,
-    "total_return_pct": 10.27,
-    "end_equity": 1102.66,
-    "max_dd_pct": -5.87,
-    "sharpe_daily_ann": 1.33,
+    "avg_win_pct": 1.46,
+    "avg_loss_pct": -1.0,
+    "expectancy_pct": 0.166,
+    "profit_factor": 1.32,
+    "total_return_pct": 5.85,
+    "end_equity": 1058.52,
+    "max_dd_pct": -5.91,
+    "sharpe_daily_ann": 1.58,
     "exits": {
-     "target": 4,
-     "eod": 28,
-     "stop": 6
+     "eod": 29,
+     "stop": 6,
+     "target": 3
     },
     "by_symbol": {
      "QQQ": {
@@ -840,7 +842,7 @@
      },
      "SPXU": {
       "trades": 6,
-      "pnl_usd": 49.84
+      "pnl_usd": 47.82
      },
      "SPY": {
       "trades": 15,
@@ -848,24 +850,24 @@
      },
      "SQQQ": {
       "trades": 12,
-      "pnl_usd": 68.86
+      "pnl_usd": 26.78
      }
     },
-    "targets_hit": 4
+    "targets_hit": 3
    },
    {
     "desk": "ema_plain",
     "label": "EMA 9/21 (no volume filter)",
     "trades": 31,
-    "win_rate_pct": 41.9,
-    "avg_win_pct": 1.68,
-    "avg_loss_pct": -0.75,
-    "expectancy_pct": 0.271,
-    "profit_factor": 1.63,
-    "total_return_pct": 8.28,
-    "end_equity": 1082.84,
-    "max_dd_pct": -4.98,
-    "sharpe_daily_ann": 2.43,
+    "win_rate_pct": 45.2,
+    "avg_win_pct": 1.62,
+    "avg_loss_pct": -0.76,
+    "expectancy_pct": 0.315,
+    "profit_factor": 1.76,
+    "total_return_pct": 9.76,
+    "end_equity": 1097.59,
+    "max_dd_pct": -4.96,
+    "sharpe_daily_ann": 2.84,
     "exits": {
      "eod": 27,
      "target": 2,
@@ -873,8 +875,8 @@
     },
     "by_symbol": {
      "QQQ": {
-      "trades": 8,
-      "pnl_usd": -15.37
+      "trades": 7,
+      "pnl_usd": -10.6
      },
      "SPXU": {
       "trades": 9,
@@ -888,6 +890,10 @@
       "trades": 5,
       "pnl_usd": -38.87
      },
+     "TQQQ": {
+      "trades": 1,
+      "pnl_usd": 9.98
+     },
      "UPRO": {
       "trades": 1,
       "pnl_usd": 17.34
@@ -899,19 +905,19 @@
     "desk": "volspike_2x",
     "label": "Volume spike (2x)",
     "trades": 31,
-    "win_rate_pct": 54.8,
-    "avg_win_pct": 1.54,
-    "avg_loss_pct": -1.06,
-    "expectancy_pct": 0.366,
-    "profit_factor": 1.76,
-    "total_return_pct": 11.47,
-    "end_equity": 1114.69,
-    "max_dd_pct": -8.48,
-    "sharpe_daily_ann": 1.99,
+    "win_rate_pct": 48.4,
+    "avg_win_pct": 1.39,
+    "avg_loss_pct": -1.1,
+    "expectancy_pct": 0.103,
+    "profit_factor": 1.18,
+    "total_return_pct": 2.85,
+    "end_equity": 1028.46,
+    "max_dd_pct": -8.56,
+    "sharpe_daily_ann": 0.9,
     "exits": {
-     "target": 2,
      "eod": 26,
-     "stop": 3
+     "target": 1,
+     "stop": 4
     },
     "by_symbol": {
      "QQQ": {
@@ -920,34 +926,34 @@
      },
      "SPXU": {
       "trades": 10,
-      "pnl_usd": 96.26
+      "pnl_usd": 90.33
      },
      "SPY": {
-      "trades": 2,
-      "pnl_usd": 2.25
+      "trades": 3,
+      "pnl_usd": 0.81
      },
      "SQQQ": {
-      "trades": 5,
-      "pnl_usd": 42.73
+      "trades": 4,
+      "pnl_usd": -4.64
      },
      "TQQQ": {
-      "trades": 3,
-      "pnl_usd": -20.45
+      "trades": 4,
+      "pnl_usd": -45.72
      },
      "UPRO": {
-      "trades": 6,
-      "pnl_usd": -27.63
+      "trades": 5,
+      "pnl_usd": -33.83
      }
     },
-    "targets_hit": 2
+    "targets_hit": 1
    }
   ]
  },
  "base_rates": {
   "SPY": {
    "from": "2010-03-01",
-   "to": "2026-12-29",
-   "days": 4235,
+   "to": "2026-12-30",
+   "days": 4236,
    "pct_days_high_5pct_above_open": 0.17,
    "pct_days_low_2_5pct_below_open": 1.72,
    "pct_days_both": 0.05,
@@ -955,8 +961,8 @@
   },
   "QQQ": {
    "from": "2010-03-01",
-   "to": "2026-12-29",
-   "days": 4235,
+   "to": "2026-12-30",
+   "days": 4236,
    "pct_days_high_5pct_above_open": 0.19,
    "pct_days_low_2_5pct_below_open": 3.66,
    "pct_days_both": 0.07,
@@ -964,37 +970,37 @@
   },
   "TQQQ": {
    "from": "2010-03-01",
-   "to": "2026-12-29",
-   "days": 4235,
+   "to": "2026-12-30",
+   "days": 4236,
    "pct_days_high_5pct_above_open": 6.82,
-   "pct_days_low_2_5pct_below_open": 31.1,
+   "pct_days_low_2_5pct_below_open": 31.11,
    "pct_days_both": 1.51,
-   "pct_days_close_5pct_above_open": 3.83
+   "pct_days_close_5pct_above_open": 3.82
   },
   "UPRO": {
    "from": "2010-03-01",
-   "to": "2026-12-29",
-   "days": 4235,
+   "to": "2026-12-30",
+   "days": 4236,
    "pct_days_high_5pct_above_open": 3.26,
-   "pct_days_low_2_5pct_below_open": 21.46,
+   "pct_days_low_2_5pct_below_open": 21.48,
    "pct_days_both": 0.73,
-   "pct_days_close_5pct_above_open": 1.87
+   "pct_days_close_5pct_above_open": 1.86
   },
   "SQQQ": {
    "from": "2010-03-01",
-   "to": "2026-12-29",
-   "days": 4235,
+   "to": "2026-12-30",
+   "days": 4236,
    "pct_days_high_5pct_above_open": 10.06,
-   "pct_days_low_2_5pct_below_open": 29.09,
+   "pct_days_low_2_5pct_below_open": 29.08,
    "pct_days_both": 1.53,
    "pct_days_close_5pct_above_open": 5.08
   },
   "SPXU": {
    "from": "2010-03-01",
-   "to": "2026-12-29",
-   "days": 4235,
-   "pct_days_high_5pct_above_open": 5.79,
-   "pct_days_low_2_5pct_below_open": 18.87,
+   "to": "2026-12-30",
+   "days": 4236,
+   "pct_days_high_5pct_above_open": 5.78,
+   "pct_days_low_2_5pct_below_open": 18.86,
    "pct_days_both": 0.71,
    "pct_days_close_5pct_above_open": 2.86
   }
